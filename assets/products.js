@@ -250,13 +250,21 @@ window.BOCCINI = {
   },
   icon(name){ return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${this.icons[name]||''}</svg>`; },
   fullName(p){ return p.kind==='vial' ? `${p.series} ${p.name}` : p.name; },
+  // /zh/ pages keep the same product ids; only the copy and the page prefix change
+  locale(){ return /^\/zh(\/|$)/.test(location.pathname) ? 'zh' : 'en'; },
+  page(path){
+    const zh=this.locale()==='zh', clean=String(path||'').replace(/^\//,'');
+    if(!clean||clean==='index') return zh?'/zh/':'/';
+    return (zh?'/zh/':'/')+clean;
+  },
   card(p,i=0,extra=''){ return `
-  <a class="card rv ${p.kind} ${extra} d${i%4}" href="product?id=${p.id}">
+  <a class="card rv ${p.kind} ${extra} d${i%4}" href="${this.page('product')}?id=${p.id}">
     <div class="pic"><span class="ph"><img src="${this.image(p,360)}" width="360" height="566" alt="${p.title}" loading="lazy" decoding="async"></span></div>
     <div class="name">${this.fullName(p)}</div>
-    <div class="sub">${p.suited.slice(0,2).join(', ')}</div>
+    <div class="sub">${p.suited.slice(0,2).join(this.locale()==='zh'?'、':', ')}</div>
   </a>`; },
   byId(id){ return this.products.find(p=>p.id===id); },
   // w = 360 (cards, small rows) or 700 (the Products shelf, phones); no w = the full 1400 px bottle
-  image(p,w){ return `assets/bottles/${p.id}${w?'-'+w:''}.webp`; }
+  // Root-absolute so /zh/ routes still resolve the same bottle files under cleanUrls.
+  image(p,w){ return `/assets/bottles/${p.id}${w?'-'+w:''}.webp`; }
 };

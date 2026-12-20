@@ -263,6 +263,8 @@ def build():
 
 # the pages search engines should find; the product pages come from assets/products.js, the posts from data/posts.json
 PAGES = ["/", "/products", "/chemical-peels", "/skin-boosters", "/facial-masks", "/treatment-essentials", "/about", "/contact", "/blog"]
+# Simplified Chinese core pages live under /zh/. Blog stays English, so it is not mirrored here.
+ZH_PAGES = ["/zh", "/zh/products", "/zh/chemical-peels", "/zh/skin-boosters", "/zh/facial-masks", "/zh/treatment-essentials", "/zh/about", "/zh/contact"]
 
 
 def sitemap(posts):
@@ -273,6 +275,8 @@ def sitemap(posts):
         ids = []
     urls = [f"  <url><loc>{SITE}{u}</loc></url>" for u in PAGES]
     urls += [f"  <url><loc>{SITE}/product?id={i}</loc></url>" for i in ids]
+    urls += [f"  <url><loc>{SITE}{u}</loc></url>" for u in ZH_PAGES]
+    urls += [f"  <url><loc>{SITE}/zh/product?id={i}</loc></url>" for i in ids]
     for p in posts:
         d = str(p.get("updated") or p.get("date") or "")[:10]
         lm = f"<lastmod>{d}</lastmod>" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) else ""
