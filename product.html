@@ -18,13 +18,17 @@
 <meta property="og:description" content="Korean professional peels, PDRN skin boosters and masks for clinics in Singapore and Malaysia.">
 <meta property="og:image" content="https://www.astera.com.sg/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.astera.com.sg/product">
+<link rel="alternate" hreflang="en-SG" href="https://www.astera.com.sg/product">
+<link rel="alternate" hreflang="zh-Hans-SG" href="https://www.astera.com.sg/zh/product">
+<link rel="alternate" hreflang="x-default" href="https://www.astera.com.sg/product">
 <script>if(new URLSearchParams(location.search).has('from')) document.documentElement.classList.add('from-hero');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=111">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=111">
-<script src="assets/cms-media.js?v=111"></script>
+<link rel="stylesheet" href="assets/site.css?v=113">
+<link rel="stylesheet" href="assets/cms-fonts.css?v=113">
+<script src="assets/cms-media.js?v=113"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -194,9 +198,9 @@
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=111"></script>
-<script src="assets/turn.js?v=111"></script>
-<script src="assets/layout.js?v=111"></script>
+<script src="assets/products.js?v=113"></script>
+<script src="assets/turn.js?v=113"></script>
+<script src="assets/layout.js?v=113"></script>
 <script>
 const ALL=BOCCINI.products;
 const id=new URLSearchParams(location.search).get('id')||'am';
@@ -213,6 +217,11 @@ const idx=ALL.indexOf(pr);
   const desc=pr.seoDesc||pr.short;
   set('meta[name="description"]','name','description',desc);
   set('link[rel="canonical"]','rel','canonical',url);
+  set('link[rel="alternate"][hreflang="en-SG"]','rel','alternate',url);
+  const zhUrl=url.replace('/product?','/zh/product?');
+  set('link[rel="alternate"][hreflang="zh-Hans-SG"]','rel','alternate',zhUrl);
+  set('link[rel="alternate"][hreflang="x-default"]','rel','alternate',url);
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(el=>{ if(el.getAttribute('hreflang')==='en-SG'||el.getAttribute('hreflang')==='x-default') el.setAttribute('href',url); if(el.getAttribute('hreflang')==='zh-Hans-SG') el.setAttribute('href',zhUrl); });
   set('meta[property="og:type"]','property','og:type','product');
   set('meta[property="og:title"]','property','og:title',(pr.seoTitle||BOCCINI.fullName(pr)).split(' | ')[0]);
   set('meta[property="og:description"]','property','og:description',desc);
@@ -224,7 +233,7 @@ const idx=ALL.indexOf(pr);
   const props=[{'@type':'PropertyValue',name:'Key ingredients',value:pr.ingredients.join(', ')},{'@type':'PropertyValue',name:'Suited to',value:pr.suited.join(', ')}];
   if(pr.size) props.push({'@type':'PropertyValue',name:'Size',value:pr.size.replace(/ml$/,' ml')});
   const ld={'@context':'https://schema.org','@graph':[
-    {'@type':'Product','@id':url+'#product',name:BOCCINI.fullName(pr),url,description:pr.long,image:`${SITE}/${BOCCINI.image(pr)}`,
+    {'@type':'Product','@id':url+'#product',name:BOCCINI.fullName(pr),url,description:pr.long,image:`${SITE}${BOCCINI.image(pr)}`,
      brand:{'@id':SITE+'/#brand','@type':'Brand',name:'Boccini'},category:`Professional skincare > ${pr.line}`,
      audience:{'@type':'BusinessAudience',audienceType:'Clinics and skin professionals'},additionalProperty:props},
     {'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}]};
