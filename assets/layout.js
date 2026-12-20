@@ -98,10 +98,12 @@
     flying.veil.remove(); flying.fadeEl.remove(); flying.img.remove(); flying.src.style.visibility=''; document.documentElement.classList.remove('flying'); flying=null; });
   // reveal on scroll
   BOCCINI.reveal=function(){
-    const els=document.querySelectorAll('.rv:not(.in)');
-    if(new URLSearchParams(location.search).has('nofx')||!('IntersectionObserver' in window)){ els.forEach(el=>el.classList.add('in')); return; }
-    const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:0.12});
-    els.forEach(el=>io.observe(el));
+    const els=[...document.querySelectorAll('.rv:not(.in)')];
+    const show=el=>el.classList.add('in');
+    if(new URLSearchParams(location.search).has('nofx')||!('IntersectionObserver' in window)){ els.forEach(show); return; }
+    const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ show(e.target); io.unobserve(e.target);} }),{threshold:0.01,rootMargin:'80px 0px'});
+    els.forEach(el=>{ const r=el.getBoundingClientRect(); if(r.bottom>0&&r.top<innerHeight) show(el); else io.observe(el); });
+    setTimeout(()=>els.forEach(el=>{ if(!el.classList.contains('in')){ const r=el.getBoundingClientRect(); if(r.bottom>0&&r.top<innerHeight+40) show(el); } }), 900);
   };
 
   function counterpart(toZh){

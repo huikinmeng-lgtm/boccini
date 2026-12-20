@@ -27,34 +27,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
-<link rel="stylesheet" href="/assets/site.css?v=115">
-<link rel="preload" as="style" href="/assets/cms-fonts.css?v=115" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/assets/cms-fonts.css?v=115"></noscript>
-<script defer src="/assets/cms-media.js?v=115"></script>
+<link rel="stylesheet" href="/assets/site.css?v=116">
+<link rel="preload" as="style" href="/assets/cms-fonts.css?v=116" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/cms-fonts.css?v=116"></noscript>
+<script defer src="/assets/cms-media.js?v=116"></script>
 
 <style>
-  .dna{position:relative;height:340vh;background:#fff}
-  .dpin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center}
-  .helix{position:relative;height:100vh;overflow:hidden;background:#fff;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
-  /* the Higgsfield video: its flat pale background is lifted to white and multiplied away, so only the glass shows */
-  .helix video{position:absolute;left:50%;top:50%;height:150vh;width:auto;max-width:none;transform:translate(-50%,calc(-50% + var(--rise,0px))) rotate(-11.5deg);mix-blend-mode:multiply}
+  .dna{position:relative;height:auto;background:#fff;padding:70px 0}
+  .dpin{position:relative;height:auto;overflow:visible;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+  .helix{position:relative;height:auto;min-height:420px;overflow:hidden;background:#fff;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+  .helix img{display:block;width:min(420px,80%);height:auto;margin:0 auto;mix-blend-mode:multiply}
   .dna .side{padding:0 var(--gutter) 0 1vw;max-width:680px}
   .dna h2{font-family:var(--serif);font-weight:320;font-size:clamp(36px,4.4vw,72px);line-height:1;letter-spacing:-.02em}
   .dlead{font-size:16.5px;line-height:1.65;color:var(--ink-2);max-width:520px;margin:22px 0 36px}
-  .dstep{display:grid;grid-template-columns:58px 1fr;gap:16px;align-items:start;padding:22px 0;border-top:1px solid rgba(28,42,74,.2);opacity:.36;transition:opacity .45s ease}
+  .dstep{display:grid;grid-template-columns:58px 1fr;gap:16px;align-items:start;padding:22px 0;border-top:1px solid rgba(28,42,74,.2);opacity:1}
   .dstep:last-child{border-bottom:1px solid rgba(28,42,74,.2)}
   .dstep.on{opacity:1}
-  .dstep .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:16px;box-shadow:inset 0 0 0 1.5px var(--ink);transition:background .4s,color .4s}
-  .dstep.on .n{background:var(--ink);color:#fff}
+  .dstep .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:16px;box-shadow:inset 0 0 0 1.5px var(--ink);background:var(--ink);color:#fff}
   .dstep h3{font-family:var(--serif);font-weight:340;font-size:clamp(28px,2.8vw,42px);line-height:1.05;padding-top:2px}
-  .dstep .body{max-height:0;overflow:hidden;opacity:0;transition:max-height .6s cubic-bezier(.22,1,.36,1),opacity .45s ease}
-  .dstep.on .body{max-height:220px;opacity:1}
+  .dstep .body{max-height:none;overflow:visible;opacity:1}
+  .dstep.on .body{max-height:none;opacity:1}
   .dstep .body p{font-size:15.5px;line-height:1.65;color:var(--ink-2);margin-top:12px;max-width:480px}
   .dstep .body .with{font-size:14px;color:var(--ink)}
   @media (max-width:900px){
-    .dpin{grid-template-columns:1fr;grid-template-rows:38vh 1fr;align-items:start}
-    .helix{height:38vh}
-    .helix video{height:76vh}
+    .dpin{grid-template-columns:1fr;align-items:start}
+    .helix{min-height:0}
+    .helix img{width:min(280px,70%)}
     .dna .side{padding:0 var(--gutter)}
     .dna h2{font-size:34px}.dlead{font-size:14px;margin:12px 0 16px}
     .dstep{padding:12px 0;grid-template-columns:44px 1fr}.dstep .n{width:34px;height:34px;font-size:14px}.dstep h3{font-size:24px}
@@ -126,7 +124,6 @@
 
 <!-- ============ HERO: two portraits beside the brand statement ============ -->
 <section class="faces fhero" id="top">
-  <video class="fhvid" muted loop playsinline autoplay preload="auto" poster="/assets/story/cells-wide.jpg?v=1" aria-hidden="true"><source src="/assets/story/cells.webm?v=1" type="video/webm"><source src="/assets/story/cells.mp4?v=1" type="video/mp4"></video>
   <div class="wrap fgrid">
     <div class="ftext">
       <h1 class="rv">为护理室而设的精准护肤。</h1>
@@ -151,8 +148,8 @@
       </div>
     </div>
     <div class="fpics apics">
-      <figure class="fpic rv" data-par="-1"><div class="fimg"><img src="/assets/people/glow-1.jpg?v=3" alt="一位女士的特写，肌肤安定、水润" loading="lazy" width="1200" height="2122"></div></figure>
-      <figure class="fpic low rv d1" data-par="1"><div class="fimg"><img src="/assets/people/glow-2.jpg?v=3" alt="一位女士的特写，肌肤明亮、均匀" loading="lazy" width="1200" height="2122"></div></figure>
+      <figure class="fpic rv" data-par="-1"><div class="fimg"><img src="/assets/people/glow-1.webp?v=3" srcset="/assets/people/glow-1-700.webp?v=3 700w, /assets/people/glow-1.webp?v=3 1200w" sizes="(max-width: 900px) 44vw, 230px" alt="一位女士的特写，肌肤安定、水润" loading="lazy" decoding="async" width="1200" height="2122"></div></figure>
+      <figure class="fpic low rv d1" data-par="1"><div class="fimg"><img src="/assets/people/glow-2.webp?v=3" srcset="/assets/people/glow-2-700.webp?v=3 700w, /assets/people/glow-2.webp?v=3 1200w" sizes="(max-width: 900px) 44vw, 230px" alt="一位女士的特写，肌肤明亮、均匀" loading="lazy" decoding="async" width="1200" height="2122"></div></figure>
     </div>
   </div>
 </section>
@@ -160,7 +157,7 @@
 <!-- ============ WHO WE ARE: DNA helix turns with the scroll, the three points light up in order ============ -->
 <section class="dna" id="sequence">
   <div class="dpin">
-    <div class="helix" aria-hidden="true"><video id="helix" muted playsinline preload="none" poster="/assets/video/dna2-poster.jpg?v=2"></video></div>
+    <div class="helix" aria-hidden="true"><img id="helix" src="/assets/video/dna2-poster.webp?v=2" alt="" width="810" height="1440" loading="lazy" decoding="async"></div>
     <div class="side">
       <h2>我们是谁。</h2>
       <p class="dlead">Boccini 是专为护理室而设的专业护肤系列。Astera Skin Ventures 将其带到新加坡的诊所与皮肤护理专业人士面前。</p>
@@ -173,7 +170,7 @@
 
 <!-- ============ RESULTS / IS IT RIGHT FOR ME: a portrait on the left, two tabs on the right ============ -->
 <section class="tabsec" id="results">
-  <figure class="tabpic rv"><img src="/assets/people/about-tab.jpg?v=2" alt="一位女士闭着眼轻触面颊，肌肤安定、有光泽" loading="lazy" width="1120" height="1500"></figure>
+  <figure class="tabpic rv"><img src="/assets/people/about-tab.webp?v=2" srcset="/assets/people/about-tab-700.webp?v=2 700w, /assets/people/about-tab.webp?v=2 1120w" sizes="(max-width: 900px) 100vw, 46vw" alt="一位女士闭着眼轻触面颊，肌肤安定、有光泽" loading="lazy" decoding="async" width="1120" height="1500"></figure>
   <div class="tabside rv d1">
     <div class="tabbar" role="tablist">
       <button role="tab" id="tb1" aria-controls="tp1" aria-selected="true">效果与舒适</button>
@@ -221,14 +218,14 @@
 
 <div id="footer"></div>
 
-<script src="/assets/products.js?v=115"></script>
-<script src="/assets/products-zh.js?v=115"></script>
-<script src="/assets/layout.js?v=115"></script>
+<script src="/assets/products.js?v=116"></script>
+<script src="/assets/products-zh.js?v=116"></script>
+<script src="/assets/layout.js?v=116"></script>
 <script>
 BOCCINI.reveal();
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // the two portraits drift a little against each other as the section passes
-(function(){ const pics=[...document.querySelectorAll('.fpic')], sec=document.getElementById('about'); if(REDUCED||!sec) return;
+(function(){ const pics=[...document.querySelectorAll('.fpic')], sec=document.getElementById('about'); if(REDUCED||!sec||matchMedia('(max-width: 860px)').matches) return;
   addEventListener('scroll',()=>{ const r=sec.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return;
     const k=(r.top+r.height/2-innerHeight/2)/innerHeight; pics.forEach(p=>{ p.querySelector('.fimg img').style.transform=`translateY(${k*28*(+p.dataset.par)}px) scale(1.08)`; }); },{passive:true}); })();
 /* the portrait beside the tabs slides in from the left the first time the section comes into view */
@@ -243,28 +240,7 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
   addEventListener('resize',()=>place(tabs.find(t=>t.getAttribute('aria-selected')==='true'))); requestAnimationFrame(()=>place(tabs[0]));
   document.fonts&&document.fonts.ready.then(()=>place(tabs.find(t=>t.getAttribute('aria-selected')==='true')));
 })();
-/* The beaded helix is a Higgsfield video of one full turn; the scroll drives it, so it turns (and rises) only as the page moves.
-   The three steps light up in order as the section scrolls. */
-(function(){
-  const sec=document.getElementById('sequence'), vid=document.getElementById('helix'), steps=[...sec.querySelectorAll('.dstep')];
-  const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const TURNS=2; let goal=0, turn=0;
-  // the whole clip is fetched into memory before it is used, so it can be scrubbed to any frame on any host
-  const SRC=document.createElement('video').canPlayType('video/mp4; codecs="avc1.640028"')?'/assets/video/dna2.mp4?v=2':'/assets/video/dna2.webm?v=2';
-  new IntersectionObserver((es,io)=>{ if(!es[0].isIntersecting) return; io.disconnect();
-    fetch(SRC).then(r=>r.blob()).then(b=>{ vid.src=URL.createObjectURL(b); vid.load(); }).catch(()=>{ vid.src=SRC; }); },{rootMargin:'100% 0px'}).observe(sec);
-  function tick(){
-    const r=sec.getBoundingClientRect(), vh=innerHeight;
-    if(r.bottom>0 && r.top<vh){ const t=Math.max(0,Math.min(1,-r.top/(r.height-vh))), on=Math.min(2,Math.floor(t*3.0001)); steps.forEach((s,i)=>s.classList.toggle('on',i===on));
-      // the helix turns with the scroll (two full turns over the section), which reads as the strand travelling upward, and it rises a little too
-      const k=Math.max(0,Math.min(1,(vh-r.top)/(r.height+vh)));
-      if(!REDUCED){ goal=k*TURNS; turn+=(goal-turn)*0.12; const d=vid.duration;
-        if(d&&isFinite(d)&&vid.readyState>=2){ const tt=((turn%1)+1)%1*d; if(Math.abs(tt-vid.currentTime)>0.02) vid.currentTime=tt; }
-        vid.style.setProperty('--rise',(8-16*k).toFixed(2)+'vh'); } }
-    requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-})();
+document.querySelectorAll('#sequence .dstep').forEach(s=>s.classList.add('on'));
 </script>
 </body>
 </html>

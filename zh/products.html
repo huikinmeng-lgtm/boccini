@@ -27,10 +27,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
-<link rel="stylesheet" href="/assets/site.css?v=115">
-<link rel="preload" as="style" href="/assets/cms-fonts.css?v=115" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/assets/cms-fonts.css?v=115"></noscript>
-<script defer src="/assets/cms-media.js?v=115"></script>
+<link rel="stylesheet" href="/assets/site.css?v=116">
+<link rel="preload" as="style" href="/assets/cms-fonts.css?v=116" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/cms-fonts.css?v=116"></noscript>
+<script defer src="/assets/cms-media.js?v=116"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -165,20 +165,12 @@
 
 <div id="footer"></div>
 
-<script src="/assets/products.js?v=115"></script>
-<script src="/assets/products-zh.js?v=115"></script>
-<script src="/assets/layout.js?v=115"></script>
+<script src="/assets/products.js?v=116"></script>
+<script src="/assets/products-zh.js?v=116"></script>
+<script src="/assets/layout.js?v=116"></script>
 <script>
 const ALL=BOCCINI.products, PRODUCTS=[...ALL.filter(p=>p.shelf), BOCCINI.byId('pdrn')];   // the four peels, then the PDRN booster
-// label band metrics measured on the 1400x2200 source PNGs
-const METRICS = {
-  pdrn:{y0:900,y1:1930,lx0:200,lx1:1200,bx0:192,bx1:1208},
-  am:  {y0:862,y1:1917,lx0:294,lx1:1106,bx0:259,bx1:1140},
-  sb:  {y0:867,y1:1893,lx0:318,lx1:1085,bx0:283,bx1:1116},
-  el:  {y0:844,y1:1908,lx0:304,lx1:1097,bx0:271,bx1:1128},
-  or:  {y0:850,y1:1925,lx0:291,lx1:1111,bx0:259,bx1:1141},
-};
-const SRC_W=1400, SRC_H=2200, K=0.5, CW=SRC_W*K, CH=SRC_H*K;
+const SRC_W=1400, SRC_H=2200;
 const N=PRODUCTS.length, MAXP=N-1;
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -204,36 +196,14 @@ function setChips(pr){ (pr.benefits||[]).forEach(([ic,label],i)=>{ const c=chips
 /* ---------- bottles ---------- */
 PRODUCTS.forEach((pr,i)=>{
   const el=document.createElement('div'); el.className='item';
-  const cv=document.createElement('canvas'); cv.width=CW; cv.height=CH; el.appendChild(cv); stage.appendChild(el);
-  const img=new Image(); img.src=BOCCINI.image(pr, matchMedia('(max-width:760px)').matches?360:700);   // phones use the 360 px copy
-  const it={el,cv,ctx:cv.getContext('2d'),img,src:null,m:null,lastTheta:NaN};
-  img.onload=()=>{
-    const s=document.createElement('canvas'); s.width=CW; s.height=CH; s.getContext('2d').drawImage(img,0,0,CW,CH);
-    const m=METRICS[pr.id]; it.m={y0:m.y0*K,y1:m.y1*K,lx0:m.lx0*K,lx1:m.lx1*K,bx0:m.bx0*K,bx1:m.bx1*K};
-    it.src=s; it.lastTheta=NaN;
-  };
-  items.push(it);
+  const img=document.createElement('img');
+  const w=matchMedia('(max-width:760px)').matches?360:700;
+  img.src=BOCCINI.image(pr,w); img.srcset=`${BOCCINI.image(pr,360)} 360w, ${BOCCINI.image(pr,700)} 700w`;
+  img.sizes='(max-width:760px) 42vw, 28vw'; img.width=w; img.height=Math.round(w*2200/1400);
+  img.alt=pr.title; img.decoding='async'; if(i===0) img.fetchPriority='high';
+  el.appendChild(img); stage.appendChild(el);
+  items.push({el,img});
 });
-function drawBottle(it,theta){
-  if(!it.src) return;
-  if(Math.abs(theta-it.lastTheta)<0.003) return;
-  it.lastTheta=theta;
-  const {ctx,src,m}=it;
-  ctx.clearRect(0,0,CW,CH); ctx.drawImage(src,0,0);
-  if(REDUCED||theta===0) return;
-  const cx=(m.bx0+m.bx1)/2, r=(m.bx1-m.bx0)/2, bh=m.y1-m.y0;
-  const half=Math.asin(Math.min(1,(m.lx1-cx)/r));
-  ctx.clearRect(m.lx0,m.y0,m.lx1-m.lx0,bh);
-  for(let x=Math.floor(m.lx0); x<m.lx1; x++){
-    const phi=Math.asin(Math.max(-1,Math.min(1,(x+0.5-cx)/r)));
-    const u=phi+theta; let sx, back=0;
-    if(Math.abs(u)<=half) sx=cx+r*Math.sin(u);
-    else { sx = u>0 ? m.lx1-1 : m.lx0; back=Math.min(1,(Math.abs(u)-half)/0.7); }
-    sx=Math.max(m.lx0,Math.min(m.lx1-1,Math.round(sx)));
-    ctx.drawImage(src,sx,m.y0,1,bh,x,m.y0,1,bh);
-    if(back>0){ ctx.globalCompositeOperation='source-atop'; ctx.fillStyle=`rgba(70,45,20,${0.16*back})`; ctx.fillRect(x,m.y0,1,bh); ctx.globalCompositeOperation='source-over'; }
-  }
-}
 
 /* ---------- shelf layout ---------- */
 let p=0, active=-1, dragging=false, dragX0=0, pStart=0, downTarget=null;
@@ -248,7 +218,6 @@ function layout(){
     it.el.style.transform=`translate(${x}px,${y}px) rotate(${rot}deg) scale(${s})`;
     it.el.style.opacity=op; it.el.style.zIndex=String(10-Math.round(ad*3));
     it.el.classList.toggle('is-active', mid);
-    drawBottle(it, d*1.2);
   });
   const frac=p-Math.round(p);
   hex.style.transform=`translate(calc(-50% + ${-frac*90}px),-50%) rotate(${p*6}deg)`;
