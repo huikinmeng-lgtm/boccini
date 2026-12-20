@@ -166,16 +166,16 @@
     '.dd{position:relative;display:inline-flex}' +
     '.dd>a::after{content:"";display:inline-block;width:6px;height:6px;margin-left:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}' +
     '.dd.open>a::after{transform:translateY(1px) rotate(-135deg)}' +
-    '.dd-panel{position:absolute;top:calc(100% + 12px);left:0;transform:translateY(6px);width:min(760px,92vw);' +
-      'display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding:24px 26px 20px;background:#fff;color:#1a1a1a;' +
+    '.dd-panel{position:absolute;top:calc(100% + 12px);left:0;transform:translateY(6px);width:min(760px,92vw);max-width:calc(100vw - 8vw);' +
+      'display:none;grid-template-columns:repeat(4,1fr);gap:22px;padding:24px 26px 20px;background:#fff;color:#1a1a1a;' +
       'border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.14);opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}' +
     '.dd-panel::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}' +
-    '.dd.open .dd-panel{opacity:1;visibility:visible;transform:none}' +
+    '.dd.open .dd-panel{display:grid;opacity:1;visibility:visible;transform:none}' +
     '.dd-panel a{color:inherit;text-decoration:none;background:none;padding:0;border:0;border-radius:0;white-space:normal}' +
     '.dd-cat{display:block;font-weight:600;font-size:15px;margin-bottom:2px}' +
     '.dd-sub{display:block;font-size:12px;opacity:.55;margin-bottom:10px}' +
     '.dd-col ul{list-style:none;margin:0;padding:0}' +
-    '.dd-col li a{display:block;font-size:13.5px;padding:4px 0;opacity:.8}' +
+    '.dd-col li a{display:block;font-size:13.5px;padding:10px 0;min-height:44px;opacity:.8}' +
     '.dd-panel a:hover,.dd-panel a:focus-visible{opacity:1;text-decoration:underline}' +
     '.dd-all{grid-column:1/-1;border-top:1px solid rgba(0,0,0,.08);padding-top:12px;font-size:13.5px;font-weight:600}' +
     '@media (max-width:760px){.dd{position:static}.dd-panel{position:fixed;top:64px;left:4vw!important;right:4vw;width:auto;transform:translateY(6px);' +

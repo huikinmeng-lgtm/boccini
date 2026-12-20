@@ -39,7 +39,7 @@
   /* ---------- Why: the lens opens into a light page, the bottle sits in a big disc and comes into focus ---------- */
   .why{position:absolute;inset:0;z-index:5;background:#fff;visibility:hidden;color:var(--ink)}
   .why .col{position:absolute;left:0;top:0;bottom:0;width:38%;background:#e4ecf8}
-  .why .rise{position:absolute;left:0;right:0;bottom:0;height:0;background:#e4ecf8}
+  .why .rise{position:absolute;left:0;right:0;bottom:0;height:100%;background:#e4ecf8;transform:scaleY(0);transform-origin:bottom center;will-change:transform}
   .why .disc{position:absolute;width:130vh;height:130vh;left:calc(37vw - 130vh);top:-15vh;border-radius:50%;background:#fff}
   .wset{position:absolute;left:45%;right:var(--gutter);top:50%;transform:translateY(-50%);max-width:760px;opacity:0;visibility:hidden}
   .ws{font-family:var(--serif);font-weight:340;font-size:clamp(28px,3.5vw,58px);line-height:1.06;letter-spacing:-.012em}
@@ -145,7 +145,7 @@
     .wset{left:var(--gutter);right:var(--gutter);top:52vh;transform:none;max-width:none}
     .ws{font-size:26px}
     .wn{margin-top:18px;padding-top:14px;font-size:13.5px}
-    .head{top:11vh;left:var(--gutter);right:var(--gutter);transform:none;text-align:center}
+    .head{top:17.5vh;left:var(--gutter);right:var(--gutter);transform:none;text-align:center}
     .head .tag{justify-content:center;font-size:9px;margin-bottom:10px}.head .tag::before{display:none}
     .head .series{font-size:14px;letter-spacing:.3em;font-weight:400}
     .head .name{font-size:44px;margin-top:4px}
@@ -276,7 +276,7 @@ html:not(.loaded) body[data-page="home"] .topnav{opacity:0}
 @media (max-width:760px){ .t0 .tsub{font-size:14px;margin-top:14px} .tcta{margin-top:20px} .faces3 img{width:30px;height:30px} }
 
 /* hero background: navy glass molecules, a looping video of them drifting (the still is its poster) */
-.sky{background:#16275a url(hero/bg-1.jpg?v=3) center/cover no-repeat}
+.sky{background:#16275a url(hero/bg-1.webp?v=4) center/cover no-repeat}
 .sky::before{display:none}
 .skyvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #mols{display:none}
