@@ -25,12 +25,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=113">
-<link rel="stylesheet" href="/assets/cms-fonts.css?v=113">
-<script src="/assets/cms-media.js?v=113"></script>
-<link rel="stylesheet" href="/assets/motion.css?v=113">
-<link rel="prefetch" href="/zh/product">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=114">
+<link rel="stylesheet" href="/assets/cms-fonts.css?v=114">
+<script defer src="/assets/cms-media.js?v=114"></script>
+<link rel="stylesheet" href="/assets/motion.css?v=114">
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -155,7 +154,7 @@
 
 <!-- ============ CALL TO ACTION ============ -->
 <section class="pcta">
-  <figure class="pcpic rv"><img src="/assets/campaign/peels.jpg?v=3" alt="一位女士与大理石台上的四款 Dewy Peel" loading="lazy"></figure>
+  <figure class="pcpic rv"><img src="/assets/campaign/peels.webp?v=4" alt="一位女士与大理石台上的四款 Dewy Peel" loading="lazy" width="1120" height="1500"></figure>
   <div class="pctext">
     <h2 class="rv">把 Boccini 带进您的护理室。</h2>
     <p class="rv d1">告诉我们您的诊所与正在进行的护理。我们会回复护理方案、价格与样品。</p>
@@ -165,9 +164,9 @@
 
 <div id="footer"></div>
 
-<script src="/assets/products.js?v=113"></script>
-<script src="/assets/products-zh.js?v=113"></script>
-<script src="/assets/layout.js?v=113"></script>
+<script src="/assets/products.js?v=114"></script>
+<script src="/assets/products-zh.js?v=114"></script>
+<script src="/assets/layout.js?v=114"></script>
 <script>
 const ALL=BOCCINI.products, PRODUCTS=[...ALL.filter(p=>p.shelf), BOCCINI.byId('pdrn')];   // the four peels, then the PDRN booster
 // label band metrics measured on the 1400x2200 source PNGs
@@ -205,7 +204,7 @@ function setChips(pr){ (pr.benefits||[]).forEach(([ic,label],i)=>{ const c=chips
 PRODUCTS.forEach((pr,i)=>{
   const el=document.createElement('div'); el.className='item';
   const cv=document.createElement('canvas'); cv.width=CW; cv.height=CH; el.appendChild(cv); stage.appendChild(el);
-  const img=new Image(); img.src=BOCCINI.image(pr,700);   // the shelf canvas is 700 px wide, so the 700 px copy is enough
+  const img=new Image(); img.src=BOCCINI.image(pr, matchMedia('(max-width:760px)').matches?360:700);   // phones use the 360 px copy
   const it={el,cv,ctx:cv.getContext('2d'),img,src:null,m:null,lastTheta:NaN};
   img.onload=()=>{
     const s=document.createElement('canvas'); s.width=CW; s.height=CH; s.getContext('2d').drawImage(img,0,0,CW,CH);

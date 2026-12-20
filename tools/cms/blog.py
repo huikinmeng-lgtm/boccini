@@ -158,7 +158,7 @@ def head(title, desc, base="", canonical="", image="", og_title="", kind="websit
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css?v={v}">
 <link rel="stylesheet" href="assets/cms-fonts.css?v={v}">
-<script src="assets/cms-media.js?v={v}"></script>
+<script defer src="assets/cms-media.js?v={v}"></script>
 {org_ld()}</head>"""
 
 
