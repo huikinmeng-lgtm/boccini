@@ -27,10 +27,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site.css?v=115">
-<link rel="preload" as="style" href="assets/cms-fonts.css?v=115" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v=115"></noscript>
-<script defer src="assets/cms-media.js?v=115"></script>
+<link rel="stylesheet" href="/assets/site.css?v=116">
+<link rel="preload" as="style" href="/assets/cms-fonts.css?v=116" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/cms-fonts.css?v=116"></noscript>
+<script defer src="/assets/cms-media.js?v=116"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -106,17 +106,24 @@
     </svg>
   </div>
 
-  <a class="back" href="products">← All products</a>
+  <a class="back" href="/products">← All products</a>
   <div class="ptitle">
     <div class="series" id="series"></div>
     <h1 class="name" id="name"></h1>
   </div>
 
-  <img class="bottle" id="bottle" alt="" fetchpriority="high" width="1400" height="2200">
+  <img class="bottle" id="bottle" alt="" fetchpriority="high" decoding="async" width="1400" height="2200">
+  <script>
+  (function(){ var ids={pdrn:1,am:1,sb:1,el:1,or:1,spirulina:1,hyocean:1,hydrating:1,radiance:1,hydromask:1,cleanser:1,marine:1,azulene:1,neugel:1};
+    var id=new URLSearchParams(location.search).get('id')||'am'; if(!ids[id]) id='pdrn';
+    var b=document.getElementById('bottle'); b.sizes='(max-width: 760px) 80vw, 808px';
+    b.srcset='/assets/bottles/'+id+'-360.webp 360w, /assets/bottles/'+id+'-700.webp 700w, /assets/bottles/'+id+'.webp 1400w';
+    b.src='/assets/bottles/'+id+'-700.webp'; })();
+  </script>
 
   <div class="pblurb">
     <p id="short"></p>
-    <a class="btn solid" id="enq1" href="contact">Enquire <span>→</span></a>
+    <a class="btn solid" id="enq1" href="/contact">Enquire <span>→</span></a>
   </div>
   <div class="pspecs">
     <div class="spec"><div class="k">Suited to</div><div class="v" id="s1"></div></div>
@@ -142,7 +149,7 @@
       <div class="spec"><div class="k">Size</div><div class="v" id="size"></div></div>
     </div>
     <div class="actions rv d4">
-      <a class="btn solid" id="enq2" href="contact">Enquire about stock <span>→</span></a>
+      <a class="btn solid" id="enq2" href="/contact">Enquire about stock <span>→</span></a>
       <a class="btn" href="#detail">Application</a>
     </div>
   </div>
@@ -152,14 +159,14 @@
       <polygon class="a" points="600,110 545,205.3 435,205.3 380,110 435,14.7 545,14.7"/>
       <polygon class="f" points="175,500 137.5,565 62.5,565 25,500 62.5,435 137.5,435"/>
     </svg>
-    <canvas id="img" role="img"></canvas>
+    <img id="img" alt="" decoding="async" fetchpriority="high" width="1400" height="2200">
   </div>
 </section>
 
 <!-- ============ THE STORY: big photos running off the edge, each with one thing to say ============ -->
 <section class="story" id="detail">
   <div class="srow">
-    <figure class="spic rv"><img id="st1" src="" alt="" loading="lazy" width="1300" height="1741"></figure>
+    <figure class="spic rv"><img id="st1" src="" alt="" loading="lazy" decoding="async" width="1300" height="1741"></figure>
     <div class="stext rv d1">
       <h3>Who it is for</h3>
       <ul class="sbig" id="whoList"></ul>
@@ -167,14 +174,14 @@
     </div>
   </div>
   <div class="srow flip">
-    <figure class="spic rv"><img id="st2" src="" alt="" loading="lazy" width="1800" height="1195"></figure>
+    <figure class="spic rv"><img id="st2" src="" alt="" loading="lazy" decoding="async" width="1600" height="1062"></figure>
     <div class="stext rv d1">
       <h3>How to use it</h3>
       <p id="apply"></p>
     </div>
   </div>
   <div class="srow">
-    <figure class="spic rv"><img id="st3" src="assets/story/drops.jpg" alt="A drop of clear serum falling into a glass dish" loading="lazy" width="1800" height="1195"></figure>
+    <figure class="spic rv"><img id="st3" src="/assets/story/drops.webp" srcset="/assets/story/drops-800.webp 800w, /assets/story/drops.webp 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="A drop of clear serum falling into a glass dish" loading="lazy" decoding="async" width="1600" height="1062"></figure>
     <div class="stext rv d1">
       <h3>What is inside</h3>
       <ul class="sbig" id="ilist"></ul>
@@ -192,7 +199,7 @@
     <div class="pairs" id="pairs"></div>
     <div class="pnav" style="margin-top:60px">
       <a id="prevP" href="#">← <span></span></a>
-      <a href="products#range">All products</a>
+      <a href="/products#range">All products</a>
       <a id="nextP" href="#"><span></span> →</a>
     </div>
   </div>
@@ -200,9 +207,8 @@
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=115"></script>
-<script src="assets/turn.js?v=115"></script>
-<script src="assets/layout.js?v=115"></script>
+<script src="/assets/products.js?v=116"></script>
+<script src="/assets/layout.js?v=116"></script>
 <script>
 const ALL=BOCCINI.products;
 const id=new URLSearchParams(location.search).get('id')||'am';
@@ -241,7 +247,7 @@ const idx=ALL.indexOf(pr);
     {'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}]};
   const sc=document.createElement('script'); sc.type='application/ld+json'; sc.textContent=JSON.stringify(ld); document.head.appendChild(sc); })();
 document.documentElement.style.setProperty('--accent',pr.accent);
-document.getElementById('pbg').style.backgroundImage=`url(assets/bg/${pr.bg||pr.id}.webp?v=2)`;   // each product has its own glass-molecule background in its colour (newer ones borrow one in a matching colour)
+document.getElementById('pbg').style.backgroundImage=`url(/assets/bg/${pr.bg||pr.id}.webp?v=2)`;   // each product has its own glass-molecule background in its colour (newer ones borrow one in a matching colour)
 const $=s=>document.querySelector(s);
 
 /* hero */
@@ -252,11 +258,11 @@ $('#s1').textContent=pr.spec1; $('#s2').textContent=pr.spec2;
 if(pr.tag) document.querySelector('.pspecs').insertAdjacentHTML('afterbegin','<div class="spec"><div class="k">Downtime</div><div class="v">None</div></div>');
 const bottle=$('#bottle');
 bottle.sizes='(max-width: 760px) 80vw, 808px';
-bottle.srcset=`${BOCCINI.image(pr,700)} 700w, ${BOCCINI.image(pr)} 1400w`;
-bottle.src=BOCCINI.image(pr); bottle.alt=pr.title;
-// the bottle rises a little as the page scrolls
+bottle.srcset=`${BOCCINI.image(pr,360)} 360w, ${BOCCINI.image(pr,700)} 700w, ${BOCCINI.image(pr)} 1400w`;
+bottle.src=BOCCINI.image(pr,700); bottle.alt=pr.title; bottle.decoding='async';
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!REDUCED){ let tick=false; addEventListener('scroll',()=>{ if(tick) return; tick=true; requestAnimationFrame(()=>{ bottle.style.transform=`translateY(${-Math.min(scrollY,innerHeight)*0.18}px)`; tick=false; }); },{passive:true}); }
+const MOBILE=matchMedia('(max-width: 860px)').matches;
+if(!REDUCED && !MOBILE){ let tick=false; addEventListener('scroll',()=>{ if(tick) return; tick=true; requestAnimationFrame(()=>{ bottle.style.transform=`translateY(${-Math.min(scrollY,innerHeight)*0.18}px)`; tick=false; }); },{passive:true}); }
 
 /* benefits */
 const HEXPTS='60,32 46,56.2 18,56.2 4,32 18,7.8 46,7.8';
@@ -272,14 +278,11 @@ $('#long').textContent=pr.long;
 $('#suited').textContent=pr.suited.join(' · ');
 $('#ingr').textContent=pr.ingredients.length>2 ? pr.ingredients.slice(0,2).join(' · ')+' +'+(pr.ingredients.length-2) : pr.ingredients.join(' · ');
 if(pr.size){ $('#size').textContent=pr.size; } else { $('#size').closest('.spec').style.display='none'; }
-$('#img').setAttribute('aria-label',pr.title);
-// The bottle swings round as it comes onto the screen and away again as it leaves, but never so far that the label
-// is lost: through the middle of the screen it faces front. Measured on the bottle itself, not the section.
-(function(){ const cvs=$('#img'), turn=BOCCINI.turner(cvs,pr,0.6); let cur=0;
-  (function spin(){ const r=cvs.getBoundingClientRect(), vh=innerHeight;
-    if(r.bottom>-120&&r.top<vh+120){ const k=(r.top+r.height/2-vh/2)/vh, x=Math.min(1,Math.max(0,(Math.abs(k)-0.24)/0.5)), e=x*x*(3-2*x), tg=-Math.sign(k)*1.15*e;
-      cur+=(tg-cur)*0.14; if(Math.abs(tg-cur)<0.002) cur=tg; turn(cur); }
-    requestAnimationFrame(spin); })(); })();
+const aboutImg=$('#img');
+aboutImg.alt=pr.title; aboutImg.setAttribute('aria-label',pr.title);
+aboutImg.sizes='(max-width: 760px) 70vw, 420px';
+aboutImg.srcset=`${BOCCINI.image(pr,360)} 360w, ${BOCCINI.image(pr,700)} 700w, ${BOCCINI.image(pr)} 1400w`;
+aboutImg.src=BOCCINI.image(pr,700);
 $('#apply').textContent=pr.apply;
 /* story photos: a face, the treatment, the formula */
 // the first photo is a campaign shot of a model with this product where there is one, otherwise a close-up of skin
@@ -287,23 +290,28 @@ const PIC={ pdrn:['campaign/pdrn',35,1,'A woman holding Lumina PDRN against her 
   el:['campaign/el',45,1,'A woman holding Dewy Peel EL Pro in both hands'], or:['campaign/or',45,1,'A woman balancing Dewy Peel OR Pro on her palm'],
   spirulina:['people/glow-1',24,0,'Close-up of a woman with healthy, dewy skin'], hyocean:['people/glow-2',24,0,'Close-up of a woman with healthy, dewy skin'] }[pr.id]
   || [pr.pic||'people/glow-1',24,0,'Close-up of a woman with healthy, dewy skin'];
-$('#st1').src=`assets/${PIC[0]}.webp?v=6`; $('#st1').style.objectPosition=`50% ${PIC[1]}%`; $('#st1').alt=PIC[3];
-if(PIC[0].indexOf('people/')===0){ $('#st1').width=1200; $('#st1').height=2122; }
+$('#st1').style.objectPosition=`50% ${PIC[1]}%`; $('#st1').alt=PIC[3];
+if(PIC[0].indexOf('people/')===0){ $('#st1').width=1200; $('#st1').height=2122; $('#st1').srcset=`/assets/${PIC[0]}-700.webp?v=6 700w, /assets/${PIC[0]}.webp?v=6 1200w`; }
+else { $('#st1').srcset=`/assets/${PIC[0]}-700.webp?v=6 700w, /assets/${PIC[0]}.webp?v=6 1300w`; }
+$('#st1').sizes='(max-width: 860px) 100vw, 56vw';
+$('#st1').src=`/assets/${PIC[0]}.webp?v=6`;
 $('#st1').closest('.srow').classList.toggle('tall',!!PIC[2]);
 const MASK=pr.kind==='jar'||pr.kind==='sheet'||pr.id==='azulene';
-$('#st2').src=MASK?'assets/story/mask.jpg':'assets/story/treat.jpg'; $('#st2').alt=MASK?'A therapist smoothing a gel mask over a client\'s face':'A therapist applying a clear solution to a client\'s cheek with a brush';
+const ST2=MASK?'mask':'treat';
+$('#st2').src=`/assets/story/${ST2}.webp`; $('#st2').srcset=`/assets/story/${ST2}-800.webp 800w, /assets/story/${ST2}.webp 1600w`; $('#st2').sizes='(max-width: 860px) 100vw, 56vw';
+$('#st2').alt=MASK?'Your team smoothing a gel mask over a client\'s face':'Your team applying a clear solution to a client\'s cheek with a brush';
 $('#whoList').innerHTML=pr.suited.map(x=>`<li>${x}</li>`).join('');
 $('#whoNote').textContent='It leaves skin '+pr.feel.charAt(0).toLowerCase()+pr.feel.slice(1)+'.';
-if(!REDUCED){ const pics=[...document.querySelectorAll('.spic img')]; addEventListener('scroll',()=>{ pics.forEach(im=>{ const r=im.parentNode.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return;
+if(!REDUCED && !MOBILE){ const pics=[...document.querySelectorAll('.spic img')]; addEventListener('scroll',()=>{ pics.forEach(im=>{ const r=im.parentNode.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return;
   im.style.transform=`translateY(${((r.top+r.height/2-innerHeight/2)/innerHeight)*-26}px) scale(1.09)`; }); },{passive:true}); }
 $('#ilist').innerHTML=pr.ingredients.map((x,i)=>`<li>${x}</li>`).join('');
 
 $('#pairs').innerHTML=pr.pairs.map(BOCCINI.byId.bind(BOCCINI)).filter(Boolean).map((q,i)=>BOCCINI.card(q,i)).join('');
-document.querySelectorAll('#enq1,#enq2').forEach(a=>a.href='contact?product='+pr.id);
+document.querySelectorAll('#enq1,#enq2').forEach(a=>a.href='/contact?product='+pr.id);
 
 const prev=ALL[(idx-1+ALL.length)%ALL.length], next=ALL[(idx+1)%ALL.length];
-$('#prevP').href=`product?id=${prev.id}`; $('#prevP span').textContent=prev.name;
-$('#nextP').href=`product?id=${next.id}`; $('#nextP span').textContent=next.name;
+$('#prevP').href=`/product?id=${prev.id}`; $('#prevP span').textContent=prev.name;
+$('#nextP').href=`/product?id=${next.id}`; $('#nextP span').textContent=next.name;
 
 BOCCINI.reveal();
 </script>
