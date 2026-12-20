@@ -37,6 +37,12 @@ for (const id of ["am", "sb", "el", "or", "pdrn"]) {
   if (existsSync(src)) jobs.push([src, `assets/campaign/${id}.webp`, (s) =>
     s.resize({ width: 1300, withoutEnlargement: true }).webp({ quality: 76, effort: 6 })]);
 }
+if (existsSync("assets/campaign/peels.jpg")) jobs.push(["assets/campaign/peels.jpg", "assets/campaign/peels.webp", (s) =>
+  s.resize({ width: 1120, withoutEnlargement: true }).webp({ quality: 78, effort: 6 })]);
+if (existsSync("assets/shoot/peels-shoot.jpg")) jobs.push(["assets/shoot/peels-shoot.jpg", "assets/shoot/peels-shoot.webp", (s) =>
+  s.resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 76, effort: 6 })]);
+if (existsSync("assets/hero/bg-1.jpg")) jobs.push(["assets/hero/bg-1.jpg", "assets/hero/bg-1.webp", (s) =>
+  s.resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 74, effort: 6 })]);
 
 // 4. The large people photos on product pages (the 36 px face thumbnails are already 3 to 5 KB)
 for (const f of ["glow-1", "glow-2"]) {

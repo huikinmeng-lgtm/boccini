@@ -29,11 +29,11 @@
 <script>/* Speed fix 3 (Dec 2026): no preloader; the hero shows straight away, with no staggered entrance.
    Marking the page as loaded before the first paint keeps the finished hero styles and skips their transitions. */
 document.documentElement.classList.add('loaded','pl-skip');</script>
-<link rel="preload" as="image" href="assets/hero/bg-1.jpg?v=3" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=113">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=113">
-<script src="assets/cms-media.js?v=113"></script>
-<link rel="stylesheet" href="assets/motion.css?v=113">
+<link rel="preload" as="image" href="assets/hero/bg-1.webp?v=4" fetchpriority="high">
+<link rel="stylesheet" href="assets/site.css?v=114">
+<link rel="stylesheet" href="assets/cms-fonts.css?v=114">
+<script defer src="assets/cms-media.js?v=114"></script>
+<link rel="stylesheet" href="assets/motion.css?v=114">
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -105,11 +105,11 @@ document.documentElement.classList.add('loaded','pl-skip');</script>
         <linearGradient id="paneFill" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset=".5" stop-color="#fff" stop-opacity=".025"/><stop offset="1" stop-color="#aacdff" stop-opacity=".2"/></linearGradient>
         <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".4" stop-color="#fff" stop-opacity=".14"/><stop offset=".75" stop-color="#aacdff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity=".85"/></linearGradient>
       </defs></svg>
-      <video class="skyvid" id="skyvid" muted loop playsinline preload="none" poster="assets/hero/bg-1.jpg?v=3" aria-hidden="true"></video>
+      <video class="skyvid" id="skyvid" muted loop playsinline preload="none" poster="assets/hero/bg-1.webp?v=4" aria-hidden="true"></video>
       <div id="mols"></div>
 
       <div class="it t0" id="t0">
-        <div class="trust"><span class="faces3" aria-hidden="true"><img src="assets/people/face-1.jpg?v=1" alt=""><img src="assets/people/face-2.jpg?v=1" alt=""><img src="assets/people/face-3.jpg?v=1" alt=""></span><span>Trusted by clinics and skin professionals</span></div>
+        <div class="trust"><span class="faces3" aria-hidden="true"><img src="assets/people/face-1.jpg?v=1" width="120" height="120" alt=""><img src="assets/people/face-2.jpg?v=1" width="120" height="120" alt=""><img src="assets/people/face-3.jpg?v=1" width="120" height="120" alt=""></span><span>Trusted by clinics and skin professionals</span></div>
         <h1>The peel without<br>the downtime.</h1>
         <p class="tsub">Professional resurfacing, engineered so skin carries on as normal. No recovery days to plan around.</p>
         <div class="tcta"><a class="btn tc-main" href="products">Find your peel <span>→</span></a><button class="btn tc-alt" id="explore" type="button">How it works</button></div>
@@ -144,7 +144,7 @@ document.documentElement.classList.add('loaded','pl-skip');</script>
     <i class="pdframe" id="pdframe"></i>
     <div class="pdpanel" id="pdpanel">
       <div class="pdbg" id="pdbg" aria-hidden="true"></div>
-      <img class="pdimg cut" id="pdimg" src="assets/bottles/pdrn-700.webp" srcset="assets/bottles/pdrn-700.webp 700w, assets/bottles/pdrn.webp 1400w" sizes="(max-width: 760px) 40vw, 32vw" loading="lazy" decoding="async" alt="Lumina Skin Booster PDRN">
+      <img class="pdimg cut" id="pdimg" src="assets/bottles/pdrn-700.webp" srcset="assets/bottles/pdrn-360.webp 360w, assets/bottles/pdrn-700.webp 700w, assets/bottles/pdrn.webp 1400w" width="700" height="1100" sizes="(max-width: 760px) 40vw, 32vw" loading="lazy" decoding="async" alt="Lumina Skin Booster PDRN">
       <div class="pdname" id="pdname">Lumina PDRN</div>
       <div class="pfs">
         <div class="pf l" style="--y:.34"><b>PDRN 10,000 ppm</b><span>Supports cellular renewal</span></div>
@@ -177,7 +177,7 @@ document.documentElement.classList.add('loaded','pl-skip');</script>
 
 <!-- ============ CALL TO ACTION: the peels on white with a little green, headline and buttons in the open space above ============ -->
 <section class="shoot" id="enquire">
-  <img src="assets/shoot/peels-shoot.jpg?v=4" alt="Two Dewy Peel vials on a white surface with green leaves, one standing and one on its side" loading="lazy">
+  <img src="assets/shoot/peels-shoot.webp?v=5" alt="Two Dewy Peel vials on a white surface with green leaves, one standing and one on its side" loading="lazy" width="1600" height="896">
   <div class="shoot-cta">
     <h2 class="rv">Bring our best sellers into your treatment room.</h2>
     <p class="rv d1">Tell us about your clinic and the treatments you run. We will come back with protocols, pricing and samples.</p>
@@ -187,8 +187,8 @@ document.documentElement.classList.add('loaded','pl-skip');</script>
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=113"></script>
-<script src="assets/layout.js?v=113"></script>
+<script src="assets/products.js?v=114"></script>
+<script src="assets/layout.js?v=114"></script>
 <script>
 const PRODUCTS=BOCCINI.products.filter(p=>p.shelf);
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -197,11 +197,14 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
 const ease=x=>x*x*(3-2*x), easeIn=x=>x*x*x, lerp=(a,b,x)=>a+(b-a)*x;
 (function(){ const v=document.getElementById('skyvid'); if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+  if(conn&&(conn.saveData||/(^|[^a-z])(2g|3g)$/.test(conn.effectiveType||''))) return;   // keep the poster on Save-Data or slow mobile links
   const pick=(new URLSearchParams(location.search).get('hero')||'').toLowerCase(), base={a:'var-a',b:'var-b',k1:'k1',k2:'k2'}[pick]||'bg-1';   // ?hero=a or ?hero=b previews the two new versions
   if(base!=='bg-1') v.poster=`assets/hero/${base}.jpg?v=1`;
-  const go=()=>{ v.innerHTML=`<source src="assets/hero/${base}.webm?v=3" type="video/webm"><source src="assets/hero/${base}.mp4?v=3" type="video/mp4">`; v.load(); v.play().catch(()=>{});
+  const go=()=>{ v.innerHTML=`<source src="assets/hero/${base}.webm?v=4" type="video/webm"><source src="assets/hero/${base}.mp4?v=4" type="video/mp4">`; v.load(); v.play().catch(()=>{});
     new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?v.play().catch(()=>{}):v.pause())).observe(document.getElementById('top')); };
-  if(document.readyState==='complete') go(); else addEventListener('load',go); })();
+  const arm=()=>{ if('requestIdleCallback' in window) requestIdleCallback(go,{timeout:1600}); else setTimeout(go,350); };
+  if(document.readyState==='complete') arm(); else addEventListener('load',arm); })();
 const pin=$('pin'), sky=$('sky'), why=$('why'), wall=$('wall'), nav=$('topnav');
 let VH=innerHeight, INTRO=0;
 let TXR=0;                                                   // right edge of the hero words, so the centred bottle never sits on them
@@ -219,13 +222,20 @@ const METRICS = {
   or:  {y0:850,y1:1925,lx0:291,lx1:1111,bx0:259,bx1:1141},
 };
 const SRC_W=1400, SRC_H=2200, K=0.5, CW=SRC_W*K, CH=SRC_H*K;   // 700x1100: drawn from the 700 px copy, and a quarter of the pixels to push each frame
+const BOTTLE_W=matchMedia('(max-width:760px)').matches?360:700;
 const HB=PRODUCTS.map((pr,i)=>{
   const cv=document.createElement('canvas'); cv.width=CW; cv.height=CH; cv.style.zIndex=10-i; $('hb').appendChild(cv);
-  const it={cv,ctx:cv.getContext('2d'),src:null,m:null,last:NaN}, img=new Image(); img.src=BOCCINI.image(pr,700);
-  (img.decode?img.decode():new Promise(r=>img.onload=r)).catch(()=>{}).then(()=>{ const c=document.createElement('canvas'); c.width=CW; c.height=CH; c.getContext('2d').drawImage(img,0,0,CW,CH);
-    const m=METRICS[pr.id]; it.m={y0:m.y0*K,y1:m.y1*K,lx0:m.lx0*K,lx1:m.lx1*K,bx0:m.bx0*K,bx1:m.bx1*K}; it.src=c; it.last=NaN; });
-  return it;
+  return {cv,ctx:cv.getContext('2d'),src:null,m:null,last:NaN,pr};
 });
+function loadHeroBottles(){
+  HB.forEach(it=>{
+    if(it.src||it.loading) return; it.loading=1;
+    const img=new Image(); img.src=BOCCINI.image(it.pr,BOTTLE_W);
+    (img.decode?img.decode():new Promise(r=>img.onload=r)).catch(()=>{}).then(()=>{ const c=document.createElement('canvas'); c.width=CW; c.height=CH; c.getContext('2d').drawImage(img,0,0,CW,CH);
+      const m=METRICS[it.pr.id]; it.m={y0:m.y0*K,y1:m.y1*K,lx0:m.lx0*K,lx1:m.lx1*K,bx0:m.bx0*K,bx1:m.bx1*K}; it.src=c; it.last=NaN; });
+  });
+}
+if('requestIdleCallback' in window) requestIdleCallback(loadHeroBottles,{timeout:900}); else setTimeout(loadHeroBottles,180);
 // The glass and cap stay put; the label is unwrapped and redrawn on a cylinder at angle theta, so the bottle reads as turning.
 function drawBottle(it,theta){
   if(!it.src) return;
@@ -302,7 +312,7 @@ function intro(t,now){
   // the Why page slides up from below while the bottle sinks down into it
   const up=ease(seg(t,.08,.27));
   why.style.visibility=t<.08?'hidden':'visible'; why.style.transform=`translateY(${(1-up)*100}%)`;
-  rise.style.height=(ease(seg(t,.44,.54))*100)+'%';
+  rise.style.transform=`scaleY(${ease(seg(t,.44,.54))})`;
   // the four-column wall the bottles finally open into
   const wo=seg(t,.82,.90); fade(wall,wo);
   WCOL.forEach((c,i)=>{ const o=seg(t,.93+i*.012,.985); c.style.setProperty('--o',o); });
@@ -354,7 +364,7 @@ BOCCINI.reveal();
   // a click on the link sends the product cut-out flying from exactly where the photographed bottle stands
   // each feature gets a small 3D pink-glass object turning a full circle (Higgsfield videos on white, multiplied into the page so no card shows)
   const PICS=['dna','peptides','probiotics','shield'];
-  F.forEach((f,i)=>f.insertAdjacentHTML('afterbegin',PICS[i]==='shield'?`<i class="pi" aria-hidden="true"><img class="coin" src="assets/video/icons/shield.jpg?v=3" alt=""></i>`:`<i class="pi" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/video/icons/${PICS[i]}.jpg?v=2"><source src="assets/video/icons/${PICS[i]}.webm?v=2" type="video/webm"><source src="assets/video/icons/${PICS[i]}.mp4?v=2" type="video/mp4"></video></i>`));
+  F.forEach((f,i)=>f.insertAdjacentHTML('afterbegin',PICS[i]==='shield'?`<i class="pi" aria-hidden="true"><img class="coin" src="assets/video/icons/shield.jpg?v=3" width="280" height="280" alt=""></i>`:`<i class="pi" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/video/icons/${PICS[i]}.jpg?v=2"><source src="assets/video/icons/${PICS[i]}.webm?v=2" type="video/webm"><source src="assets/video/icons/${PICS[i]}.mp4?v=2" type="video/mp4"></video></i>`));
   const ICONV=[...sec.querySelectorAll('.pi video')];
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver(es=>es.forEach(e=>ICONV.forEach(v=>e.isIntersecting?v.play().catch(()=>{}):v.pause()))).observe(sec);
   const bg=$('pdbg');                                        // the pink glass molecule photo behind the opened page

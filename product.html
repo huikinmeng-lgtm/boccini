@@ -26,9 +26,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=113">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=113">
-<script src="assets/cms-media.js?v=113"></script>
+<link rel="stylesheet" href="assets/site.css?v=114">
+<link rel="stylesheet" href="assets/cms-fonts.css?v=114">
+<script defer src="assets/cms-media.js?v=114"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -157,7 +157,7 @@
 <!-- ============ THE STORY: big photos running off the edge, each with one thing to say ============ -->
 <section class="story" id="detail">
   <div class="srow">
-    <figure class="spic rv"><img id="st1" src="" alt="" loading="lazy"></figure>
+    <figure class="spic rv"><img id="st1" src="" alt="" loading="lazy" width="1300" height="1741"></figure>
     <div class="stext rv d1">
       <h3>Who it is for</h3>
       <ul class="sbig" id="whoList"></ul>
@@ -165,14 +165,14 @@
     </div>
   </div>
   <div class="srow flip">
-    <figure class="spic rv"><img id="st2" src="" alt="" loading="lazy"></figure>
+    <figure class="spic rv"><img id="st2" src="" alt="" loading="lazy" width="1800" height="1195"></figure>
     <div class="stext rv d1">
       <h3>How to use it</h3>
       <p id="apply"></p>
     </div>
   </div>
   <div class="srow">
-    <figure class="spic rv"><img id="st3" src="assets/story/drops.jpg" alt="A drop of clear serum falling into a glass dish" loading="lazy"></figure>
+    <figure class="spic rv"><img id="st3" src="assets/story/drops.jpg" alt="A drop of clear serum falling into a glass dish" loading="lazy" width="1800" height="1195"></figure>
     <div class="stext rv d1">
       <h3>What is inside</h3>
       <ul class="sbig" id="ilist"></ul>
@@ -198,9 +198,9 @@
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=113"></script>
-<script src="assets/turn.js?v=113"></script>
-<script src="assets/layout.js?v=113"></script>
+<script src="assets/products.js?v=114"></script>
+<script src="assets/turn.js?v=114"></script>
+<script src="assets/layout.js?v=114"></script>
 <script>
 const ALL=BOCCINI.products;
 const id=new URLSearchParams(location.search).get('id')||'am';
@@ -286,6 +286,7 @@ const PIC={ pdrn:['campaign/pdrn',35,1,'A woman holding Lumina PDRN against her 
   spirulina:['people/glow-1',24,0,'Close-up of a woman with healthy, dewy skin'], hyocean:['people/glow-2',24,0,'Close-up of a woman with healthy, dewy skin'] }[pr.id]
   || [pr.pic||'people/glow-1',24,0,'Close-up of a woman with healthy, dewy skin'];
 $('#st1').src=`assets/${PIC[0]}.webp?v=6`; $('#st1').style.objectPosition=`50% ${PIC[1]}%`; $('#st1').alt=PIC[3];
+if(PIC[0].indexOf('people/')===0){ $('#st1').width=1200; $('#st1').height=2122; }
 $('#st1').closest('.srow').classList.toggle('tall',!!PIC[2]);
 const MASK=pr.kind==='jar'||pr.kind==='sheet'||pr.id==='azulene';
 $('#st2').src=MASK?'assets/story/mask.jpg':'assets/story/treat.jpg'; $('#st2').alt=MASK?'A therapist smoothing a gel mask over a client\'s face':'A therapist applying a clear solution to a client\'s cheek with a brush';
