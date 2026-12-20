@@ -155,9 +155,11 @@ def head(title, desc, base="", canonical="", image="", og_title="", kind="websit
 <meta name="description" content="{html.escape(desc, quote=True)}">
 {og}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
 <link rel="stylesheet" href="assets/site.css?v={v}">
-<link rel="stylesheet" href="assets/cms-fonts.css?v={v}">
+<link rel="preload" as="style" href="assets/cms-fonts.css?v={v}" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v={v}"></noscript>
 <script defer src="assets/cms-media.js?v={v}"></script>
 {org_ld()}</head>"""
 
