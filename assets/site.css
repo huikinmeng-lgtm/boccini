@@ -184,6 +184,11 @@ html.from-hero .peek .bottle{animation:none}
 .peek .series{font-family:var(--sans);font-weight:300;font-size:clamp(18px,2.6vw,38px);letter-spacing:.14em;text-transform:uppercase;line-height:1;margin-top:14px}
 .peek .name{font-family:var(--serif);font-weight:340;font-size:clamp(42px,5.5vw,84px);line-height:.95;letter-spacing:-.01em;margin-top:6px}
 .peek .name.long{font-size:clamp(34px,4.6vw,68px);margin-top:10px}
+/* the line under the name says what the product is, in the words people search for */
+.peek .ptitle h1{font:inherit;letter-spacing:0}
+.peek .ptitle h1>span{display:block}
+.peek .kind{font-family:var(--sans);font-size:clamp(15px,1.25vw,19px);line-height:1.35;color:var(--ink-2);margin-top:14px}
+.pmore{margin-top:28px}
 .peek .pblurb{position:absolute;left:var(--gutter);bottom:9vh;max-width:300px;z-index:4}
 .peek .pblurb p{font-size:14px;line-height:1.65;color:var(--ink-2);margin-bottom:26px}
 .peek .pspecs{position:absolute;right:var(--gutter);bottom:9vh;min-width:170px;z-index:4}

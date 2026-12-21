@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Boccini CMS engine: find every word and photo on the site, and write the editors' changes back into it.
 
-    python3 tools/cms/cms.py            build the blog, apply data/cms.json to the site, then write admin/seed.json
+    python3 tools/cms/cms.py            build the blog, apply data/cms.json to the site, build the product pages, then write admin/seed.json
     python3 tools/cms/cms.py seed       only write admin/seed.json
     python3 tools/cms/cms.py apply FILE apply a changes file downloaded from the admin (test mode), then the same as above
 
@@ -29,9 +29,10 @@ FONT_SCOPE = "@fonts"   # font choices are saved as changes with this scope and 
 SHARED = [  # (file, name shown in the admin)
     ("assets/layout.js", "Menu and footer"),
     ("assets/products.js", "Products: names, descriptions, benefits and how to use"),
+    ("data/product-pages.json", "Product pages: the line under each name, and the questions and answers"),
 ]
 MEDIA_JS = os.path.join(ROOT, "assets", "cms-media.js")
-SKIP_DIRS = {"admin", "api", "assets", "tools", "data", "supabase", "node_modules", "blog"}
+SKIP_DIRS = {"admin", "api", "assets", "tools", "data", "supabase", "node_modules", "blog", "product-pages"}
 NOT_PAGES = {"404.html"}
 SITE = "https://www.astera.com.sg"   # share pictures and schema carry the full address
 
@@ -886,6 +887,9 @@ def run():
     import blog
     blog.build()
     apply()
+    # the product pages are built from the files the changes were just written into (needs Node, which GitHub's runner has)
+    import subprocess
+    subprocess.run(["node", os.path.join(ROOT, "tools", "cms", "products.mjs")], check=True)
     seed()
 
 
