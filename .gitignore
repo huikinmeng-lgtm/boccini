@@ -1,6 +1,8 @@
 # system and editor files
 .DS_Store
 .claude/
+__pycache__/
+*.pyc
 
 # source material from the client: kept local, not published
 *.pdf
