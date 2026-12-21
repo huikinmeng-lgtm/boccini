@@ -264,9 +264,9 @@ def build():
 
 
 # the pages search engines should find; the product pages come from assets/products.js, the posts from data/posts.json
-PAGES = ["/", "/products", "/chemical-peels", "/skin-boosters", "/facial-masks", "/treatment-essentials", "/about", "/contact", "/blog"]
+PAGES = ["/", "/products", "/chemical-peels", "/skin-boosters", "/facial-masks", "/treatment-essentials", "/about", "/contact", "/blog", "/professional-skincare-distributor-singapore", "/needle-less-aesthetic-treatment-singapore", "/home-based-beauty-skincare-supplier-singapore"]
 # Simplified Chinese core pages live under /zh/. Blog stays English, so it is not mirrored here.
-ZH_PAGES = ["/zh", "/zh/products", "/zh/chemical-peels", "/zh/skin-boosters", "/zh/facial-masks", "/zh/treatment-essentials", "/zh/about", "/zh/contact"]
+ZH_PAGES = ["/zh", "/zh/products", "/zh/chemical-peels", "/zh/skin-boosters", "/zh/facial-masks", "/zh/treatment-essentials", "/zh/about", "/zh/contact", "/zh/professional-skincare-distributor-singapore", "/zh/needle-less-aesthetic-treatment-singapore", "/zh/home-based-beauty-skincare-supplier-singapore"]
 
 
 def sitemap(posts):

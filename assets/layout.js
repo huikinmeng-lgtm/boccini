@@ -14,12 +14,14 @@
     products:'产品', about:'关于我们', blog:'博客', blogNote:'英文', enquire:'咨询',
     tagline:'一瓶之选。精准护肤，用在对的护理时刻。',
     dewy:'Dewy Peel', more:'更多产品', all:'全部产品', brand:'Boccini', home:'首页',
-    copy:'© 2026 Boccini. 版权所有。', wa:'通过 WhatsApp 联系我们'
+    copy:'© 2026 Boccini. 版权所有。', wa:'通过 WhatsApp 联系我们',
+    supply:'专业护肤经销', needle:'无针美容护理', homebased:'居家美容供货'
   }:{
     products:'Products', about:'About us', blog:'Blog', blogNote:'', enquire:'Enquire',
     tagline:'A bottle of choice. Precision skincare, designed for the right moment.',
     dewy:'Dewy Peel', more:'More products', all:'All products', brand:'Boccini', home:'Home',
-    copy:'© 2026 Boccini. All rights reserved.', wa:'Chat with us on WhatsApp'
+    copy:'© 2026 Boccini. All rights reserved.', wa:'Chat with us on WhatsApp',
+    supply:'For clinics & salons', needle:'Needle-less treatments', homebased:'Home-based beauty'
   };
   const blogHref='/blog';
   const blogLabel=ZH?`${t.blog} <small class="en-note">${t.blogNote}</small>`:t.blog;
@@ -40,7 +42,7 @@
       <a class="btn" href="${href('contact')}">${t.enquire} <span>→</span></a></div>
     <div><h4>${t.dewy}</h4><ul>${P.filter(p=>p.shelf).map(link).join('')}</ul></div>
     <div><h4>${t.more}</h4><ul>${P.filter(p=>!p.shelf).map(link).join('')}<li><a href="${href('products')}#range">${t.all}</a></li></ul></div>
-    <div><h4>${t.brand}</h4><ul><li><a href="${home}">${t.home}</a></li><li><a href="${href('products')}">${t.products}</a></li><li><a href="${href('about')}">${t.about}</a></li><li><a href="${blogHref}">${ZH?t.blog+'（英文）':t.blog}</a></li><li><a href="${href('contact')}">${t.enquire}</a></li></ul></div>
+    <div><h4>${t.brand}</h4><ul><li><a href="${home}">${t.home}</a></li><li><a href="${href('products')}">${t.products}</a></li><li><a href="${href('about')}">${t.about}</a></li><li><a href="${href('professional-skincare-distributor-singapore')}">${t.supply}</a></li><li><a href="${href('needle-less-aesthetic-treatment-singapore')}">${t.needle}</a></li><li><a href="${href('home-based-beauty-skincare-supplier-singapore')}">${t.homebased}</a></li><li><a href="${blogHref}">${ZH?t.blog+'（英文）':t.blog}</a></li><li><a href="${href('contact')}">${t.enquire}</a></li></ul></div>
   </div>
   <div class="foot-base"><span>${t.copy}</span><span>A bottle of choice</span></div>
 </footer>`;
