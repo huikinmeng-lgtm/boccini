@@ -5,3 +5,8 @@ supabase
 hero-options-*.mp4
 .claude
 bg-options
+
+# The layout for the product pages. /product?id=... is served from product-pages/ through the rewrites in vercel.json,
+# and a published product.html would take that address first.
+/product.html
+/zh/product.html

@@ -1,0 +1,262 @@
+<!doctype html>
+<!-- template only -->
+<!-- The layout of the 14 product pages. tools/cms/products.mjs fills it in and writes the finished pages to product-pages/.
+     This file itself is not published (.vercelignore). -->
+<!-- /template only -->
+<html lang="zh-Hans-SG">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\.me|api\.whatsapp\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1c2a4a">
+<!-- template only -->
+<script>location.replace('/zh/product-pages/'+(new URLSearchParams(location.search).get('id')||'am')+'.html');</script>
+<!-- /template only -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(sessionStorage.getItem("bpt")){sessionStorage.removeItem("bpt");document.documentElement.classList.add("pt-in")}}catch(e){}</script>
+<title>Boccini 诊所专业护肤</title>
+<meta name="description" content="面向新加坡与马来西亚诊所的韩国专业焕肤、PDRN 肌底精华与面膜。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boccini">
+<meta property="og:title" content="Boccini 诊所专业护肤">
+<meta property="og:description" content="面向新加坡与马来西亚诊所的韩国专业焕肤、PDRN 肌底精华与面膜。">
+<meta property="og:image" content="https://www.astera.com.sg/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.astera.com.sg/zh/product">
+<link rel="alternate" hreflang="en-SG" href="https://www.astera.com.sg/product">
+<link rel="alternate" hreflang="zh-Hans-SG" href="https://www.astera.com.sg/zh/product">
+<link rel="alternate" hreflang="x-default" href="https://www.astera.com.sg/product">
+<script>if(new URLSearchParams(location.search).has('from')) document.documentElement.classList.add('from-hero');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
+<link rel="stylesheet" href="/assets/site.css?v=118">
+<link rel="preload" as="style" href="/assets/cms-fonts.css?v=118" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/cms-fonts.css?v=118"></noscript>
+<script defer src="/assets/cms-media.js?v=118"></script>
+<script type="application/ld+json" id="org-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.astera.com.sg/#organization",
+   "name": "Astera Skin Ventures",
+   "url": "https://www.astera.com.sg/zh",
+   "description": "Astera Skin Ventures 是 Boccini 在新加坡与马来西亚的官方代理。Boccini 是韩国专业护肤品牌，向诊所与皮肤护理专业人士提供产品与流程培训、市场支持，并在本地备货。",
+   "email": "enquiry@astera.com.sg",
+   "telephone": "+65 8877 8133",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2 Jurong East Street 21, #04-13A, IMM Building",
+    "addressLocality": "Singapore",
+    "postalCode": "609601",
+    "addressCountry": "SG"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+65 8877 8133",
+    "email": "enquiry@astera.com.sg",
+    "areaServed": [
+     "SG",
+     "MY"
+    ],
+    "url": "https://wa.me/6588778133"
+   },
+   "areaServed": [
+    "SG",
+    "MY"
+   ],
+   "brand": {
+    "@id": "https://www.astera.com.sg/#brand"
+   }
+  },
+  {
+   "@type": "Brand",
+   "@id": "https://www.astera.com.sg/#brand",
+   "name": "Boccini",
+   "slogan": "A bottle of choice",
+   "url": "https://www.astera.com.sg/zh",
+   "description": "Boccini 是专为护理室而设的韩国专业护肤品牌，为诊所与皮肤护理专业人士提供肌底精华、化学焕肤、面膜与基础护理。"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.astera.com.sg/#website",
+   "url": "https://www.astera.com.sg/zh",
+   "name": "Boccini",
+   "publisher": {
+    "@id": "https://www.astera.com.sg/#organization"
+   },
+   "inLanguage": "zh-Hans-SG"
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="product">
+
+<!-- ============ HERO: the bottle peeks over the fold ============ -->
+<section class="peek" id="peek">
+
+  <div class="pbg" id="pbg" aria-hidden="true"></div>
+
+  <div class="hexes" aria-hidden="true">
+    <svg viewBox="0 0 600 600" stroke-linejoin="round">
+      <polygon points="540,300 420,507.8 180,507.8 60,300 180,92.2 420,92.2"/>
+      <polygon class="a" points="600,110 545,205.3 435,205.3 380,110 435,14.7 545,14.7"/>
+      <polygon class="f" points="175,500 137.5,565 62.5,565 25,500 62.5,435 137.5,435"/>
+    </svg>
+  </div>
+
+  <a class="back" href="/zh/products">← 全部产品</a>
+  <div class="ptitle">
+    <h1><span class="series" id="series"></span>
+      <span class="name" id="name"></span>
+      <span class="kind" id="kind"></span></h1>
+  </div>
+
+  <img class="bottle" id="bottle" alt="" fetchpriority="high" decoding="async" width="1400" height="2200">
+
+  <div class="pblurb">
+    <p id="short"></p>
+    <a class="btn solid" id="enq1" href="/zh/contact">咨询 <span>→</span></a>
+  </div>
+  <div class="pspecs">
+    <div class="spec"><div class="k">适合</div><div class="v" id="s1"></div></div>
+    <div class="spec"><div class="k">核心成分</div><div class="v" id="s2"></div></div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="section tight" id="benefits" style="padding-top:70px">
+  <div class="wrap">
+    <div class="benefits" id="benefitRow"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT THE FORMULA ============ -->
+<section class="phero sub" id="about">
+  <div>
+    <h2 class="feel rv d1" id="feel"></h2>
+    <p class="long rv d2" id="long"></p>
+    <div class="specgrid three rv d3">
+      <div class="spec"><div class="k">适合</div><div class="v" id="suited"></div></div>
+      <div class="spec"><div class="k">核心成分</div><div class="v" id="ingr"></div></div>
+      <div class="spec"><div class="k">规格</div><div class="v" id="size"></div></div>
+    </div>
+    <div class="actions rv d4">
+      <a class="btn solid" id="enq2" href="/zh/contact">咨询库存 <span>→</span></a>
+      <a class="btn" href="#detail">使用方法</a>
+    </div>
+  </div>
+  <div class="pic rv d2">
+    <svg viewBox="0 0 600 600" stroke-linejoin="round">
+      <polygon points="540,300 420,507.8 180,507.8 60,300 180,92.2 420,92.2"/>
+      <polygon class="a" points="600,110 545,205.3 435,205.3 380,110 435,14.7 545,14.7"/>
+      <polygon class="f" points="175,500 137.5,565 62.5,565 25,500 62.5,435 137.5,435"/>
+    </svg>
+    <img id="img" alt="" decoding="async" fetchpriority="high" width="1400" height="2200">
+  </div>
+</section>
+
+<!-- ============ THE STORY: big photos running off the edge, each with one thing to say ============ -->
+<section class="story" id="detail">
+  <div class="srow" id="row1">
+    <figure class="spic rv"><img id="st1" src="" alt="" loading="lazy" decoding="async" width="1300" height="1741"></figure>
+    <div class="stext rv d1">
+      <h3>适合谁</h3>
+      <ul class="sbig" id="whoList"></ul>
+      <p id="whoNote"></p>
+    </div>
+  </div>
+  <div class="srow flip">
+    <figure class="spic rv"><img id="st2" src="" alt="" loading="lazy" decoding="async" width="1600" height="1062"></figure>
+    <div class="stext rv d1">
+      <h3>如何使用</h3>
+      <p id="apply"></p>
+    </div>
+  </div>
+  <div class="srow">
+    <figure class="spic rv"><img id="st3" src="/assets/story/drops.webp" srcset="/assets/story/drops-800.webp 800w, /assets/story/drops.webp 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="一滴透明精华落入玻璃皿" loading="lazy" decoding="async" width="1600" height="1062"></figure>
+    <div class="stext rv d1">
+      <h3>成分一览</h3>
+      <ul class="sbig" id="ilist"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS: the answers Google and AI assistants read (the same words as the FAQ data in the head) ============ -->
+<section class="section tight" id="faq">
+  <div class="wrap cat-faq">
+    <h2 class="h2 rv">常见问题</h2>
+    <div id="faqList"></div>
+    <div class="cat-jump pmore" id="moreLinks"></div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <div class="head-row">
+      <div class="rv">
+        <h2 class="h2">搭配使用</h2>
+      </div>
+    </div>
+    <div class="pairs" id="pairs"></div>
+    <div class="pnav" style="margin-top:60px">
+      <a id="prevP" href="#">← <span></span></a>
+      <a href="/zh/products#range">全部产品</a>
+      <a id="nextP" href="#"><span></span> →</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer"></div>
+
+<script src="/assets/products.js?v=118"></script>
+<script src="/assets/products-zh.js?v=118"></script>
+<script src="/assets/layout.js?v=118"></script>
+<script>
+/* the page arrives finished; this only adds the gentle movement of the bottle and photos on larger screens */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(max-width: 860px)').matches;
+if(!still){
+  const bottle=document.getElementById('bottle'), pics=[...document.querySelectorAll('.spic img')]; let tick=false;
+  addEventListener('scroll',()=>{ if(tick) return; tick=true; requestAnimationFrame(()=>{ tick=false;
+    bottle.style.transform=`translateY(${-Math.min(scrollY,innerHeight)*0.18}px)`;
+    pics.map(im=>[im,im.parentNode.getBoundingClientRect()]).forEach(([im,r])=>{ if(r.bottom<0||r.top>innerHeight) return;
+      im.style.transform=`translateY(${((r.top+r.height/2-innerHeight/2)/innerHeight)*-26}px) scale(1.09)`; }); }); },{passive:true});
+}
+BOCCINI.reveal();
+</script>
+</body>
+</html>

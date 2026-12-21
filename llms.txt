@@ -5,7 +5,7 @@
 Key facts:
 - Range: 14 products, grouped on the site into 4 categories: Peels, Skin Boosters, Masks and Essentials. Catalog lines: Lumina Skin Booster (PDRN, Ultra Hydrating, Radiance Brightening; 30 ml, for professional use and retail). Dewy Peel Series D1 (AM Pro, EL Pro, OR Pro, SB Pro, 30 ml each, plus Dewy Neu Gel neutraliser). Professional Masks (Spirulina Powder Mask, Hyocean Aquaring Mask). Treatment Essentials (Active Soothing Cleanser, Marine Soft Skin toner, Dewy Glow Azulene Gel, Bifida Peptide Hydro Mask).
 - Dewy Peel D1 actives: AM Pro 10% gluconolactone (PHA), pH 3.26; EL Pro 20% lactic acid, pH 3.13; OR Pro 10% mandelic + tranexamic, pH 3.07; SB Pro 5% salicylic + glycolic, pH 3.37. The solutions are layered in one session (AM, then EL, then OR or SB), neutralised with Dewy Neu Gel and followed by Lumina PDRN. The full treatment takes about 45 to 47 minutes.
-- Partner support: hands-on product and protocol training for doctors and therapists, marketing support, and stock held locally with delivery across Singapore and Malaysia.
+- Partner support: hands-on product and protocol training for doctors and your team, marketing support, and stock held locally with delivery across Singapore and Malaysia.
 - Positioning: "The peel without the downtime." The Dewy Peels exfoliate gradually and keep skin comfortable, so clients carry on as normal afterwards. They work best as a course of sessions.
 - Treatment sequence: peel, then booster, then mask. The skin professional chooses the formula and sequence for each skin.
 - Lumina PDRN contains PDRN at 10,000 ppm, Lactobacillus and Bifida ferment lysate and 7 peptides.
@@ -42,10 +42,20 @@ Key facts:
 - [Active Soothing Cleanser](https://www.astera.com.sg/product?id=cleanser): foaming cleanser (artemisia, witch hazel, sophora, tea tree) that cleanses without disrupting the barrier and controls oil; all skin types. 1000 ml.
 - [Marine Soft Skin](https://www.astera.com.sg/product?id=marine): mineral marine toner (sea water, ceramide NP, panthenol, marine algae) that rebalances pH and hydrates; also a wet compress for sensitive or sunburned skin. 1000 ml.
 
+## Chinese pages
+
+- Simplified Chinese versions of the core pages, the Singapore B2B guides, and all 14 products are under https://www.astera.com.sg/zh. The blog remains in English.
+- [新加坡专业护肤经销商](https://www.astera.com.sg/zh/professional-skincare-distributor-singapore)
+- [新加坡无针美容护理](https://www.astera.com.sg/zh/needle-less-aesthetic-treatment-singapore)
+- [新加坡居家美容护肤供应商](https://www.astera.com.sg/zh/home-based-beauty-skincare-supplier-singapore)
+
 ## Company
 
 - [About Boccini](https://www.astera.com.sg/about): who makes Boccini, its mission, which Dewy Peel suits which skin, and answers to common questions from clinics (downtime, sessions, treatment order, PDRN, pricing and samples).
 - [All products](https://www.astera.com.sg/products): the full range with what each product suits.
+- [Professional skincare distributor Singapore](https://www.astera.com.sg/professional-skincare-distributor-singapore): how clinics and beauty salons source Boccini through Astera Skin Ventures, including salon supply and named professional formulas.
+- [Needle-less aesthetic treatment Singapore](https://www.astera.com.sg/needle-less-aesthetic-treatment-singapore): no-downtime, needle-less peel and topical skin booster protocols for Singapore clinics and salons.
+- [Home-based beauty skincare supplier Singapore](https://www.astera.com.sg/home-based-beauty-skincare-supplier-singapore): how home-based beauty studios and solo practitioners enquire for Boccini professional skincare.
 - [Enquire](https://www.astera.com.sg/contact): how clinics request protocols, pricing and samples.
 
 ## Blog

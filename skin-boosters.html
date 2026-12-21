@@ -2,6 +2,32 @@
 <html lang="en-SG">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\.me|api\.whatsapp\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
@@ -13,6 +39,9 @@
 <title>PDRN Skin Boosters for Clinics, Singapore | Boccini Lumina</title>
 <meta name="description" content="Lumina PDRN skin booster with 10,000 ppm PDRN, plus Ultra Hydrating and Radiance Brightening concentrates. Korean, for clinics and retail in Singapore.">
 <link rel="canonical" href="https://www.astera.com.sg/skin-boosters">
+<link rel="alternate" hreflang="en-SG" href="https://www.astera.com.sg/skin-boosters">
+<link rel="alternate" hreflang="zh-Hans-SG" href="https://www.astera.com.sg/zh/skin-boosters">
+<link rel="alternate" hreflang="x-default" href="https://www.astera.com.sg/skin-boosters">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Boccini">
 <meta property="og:title" content="PDRN Skin Boosters for Clinics, Singapore">
@@ -23,10 +52,12 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=111">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=111">
-<script src="assets/cms-media.js?v=111"></script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=118">
+<link rel="preload" as="style" href="assets/cms-fonts.css?v=118" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v=118"></noscript>
+<script defer src="assets/cms-media.js?v=118"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -197,7 +228,7 @@
      "name": "Are Lumina skin boosters injectable?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Lumina Skin Boosters are concentrates applied evenly over the skin after toning. They can be used alongside MTS treatments."
+      "text": "No. Lumina Skin Boosters are concentrates applied evenly over the skin after toning. They can be used alongside MTS treatments. Clinics and salons looking for a needle-less aesthetic treatment can read the Singapore protocol guide."
      }
     },
     {
@@ -249,7 +280,8 @@
     <h1>PDRN and Korean skin boosters for clinics</h1>
       <p>Lumina Skin Booster is Boccini&#x27;s line of three Korean skin booster concentrates, 30 ml each, for professional use and for resale to clients. The hero is Lumina Skin Booster PDRN, a regenerative concentrate with PDRN at 10,000 ppm, probiotic ferment lysates and a 7-peptide complex.</p>
       <p>Each booster is applied evenly over the face after toning and can be used alongside MTS treatments. PDRN is infused straight after a neutralised Dewy Peel and continued at home; Ultra Hydrating prepares skin from one week before MTS, peels or laser; Radiance Brightening targets dullness and pigmentation.</p>
-    <div class="cat-jump" aria-label="Other categories"><a href="/chemical-peels">Peels</a> <a href="/facial-masks">Masks</a> <a href="/treatment-essentials">Essentials</a> <a href="/products">All products</a></div>
+      <p>These are needle-less, topical boosters for clinics and salons. For a no-downtime protocol your team can run, see <a href="/needle-less-aesthetic-treatment-singapore">needle-less aesthetic treatment in Singapore</a>.</p>
+    <div class="cat-jump" aria-label="Other categories"><a href="/chemical-peels">Peels</a> <a href="/facial-masks">Masks</a> <a href="/treatment-essentials">Essentials</a> <a href="/products">All products</a> <a href="/needle-less-aesthetic-treatment-singapore">Needle-less treatments</a></div>
   </header>
 
   <!-- Bottle cards, drawn by products.js (same cards as the Products page). Products without a bottle photo yet are skipped here but still listed below. -->
@@ -300,7 +332,7 @@
       <details class="cat-q"><summary><h3>How much PDRN is in Lumina Skin Booster PDRN?</h3></summary><p>10,000 ppm, together with Lactobacillus and Bifida ferment lysate and a peptide complex of 7 peptides.</p></details>
       <details class="cat-q"><summary><h3>What does PDRN do in Lumina PDRN?</h3></summary><p>In the Boccini formula, PDRN supports cellular renewal, skin recovery and collagen activity. The probiotic ferment lysates support skin balance and resilience, and the 7 peptides support structural integrity.</p></details>
       <details class="cat-q"><summary><h3>How is Lumina PDRN used in clinic?</h3></summary><p>Apply 3 ml evenly over the whole face and leave for 3 to 5 minutes. It may be used with beauty equipment to aid absorption. One 30 ml bottle gives about 10 treatments. Clients then continue it daily at home.</p></details>
-      <details class="cat-q"><summary><h3>Are Lumina skin boosters injectable?</h3></summary><p>No. Lumina Skin Boosters are concentrates applied evenly over the skin after toning. They can be used alongside MTS treatments.</p></details>
+      <details class="cat-q"><summary><h3>Are Lumina skin boosters injectable?</h3></summary><p>No. Lumina Skin Boosters are concentrates applied evenly over the skin after toning. They can be used alongside MTS treatments. Clinics and salons looking for a needle-less aesthetic treatment can read the <a href="/needle-less-aesthetic-treatment-singapore">Singapore protocol guide</a>.</p></details>
       <details class="cat-q"><summary><h3>Which skin booster should be used before a procedure?</h3></summary><p>Lumina Skin Booster Ultra Hydrating. For best results, begin it one week before MTS, peels or laser to prepare the skin. Lumina PDRN is used before advanced procedures and for recovery after peels and laser.</p></details>
       <details class="cat-q"><summary><h3>Which booster pairs with which peel?</h3></summary><p>Lumina PDRN is infused straight after any neutralised Dewy Peel. Ultra Hydrating shares a concern family with Dewy Peel AM Pro (dry, sensitive skin), and Radiance Brightening with Dewy Peel OR Pro (pigmentation and dullness).</p></details>
       <details class="cat-q"><summary><h3>Can clinics resell Lumina skin boosters to clients?</h3></summary><p>Yes. All three Lumina Skin Boosters are for professional use and retail, so clinics can use them in treatment and resell them to clients for home care.</p></details>
@@ -313,7 +345,7 @@
       <li><strong>Korean professional skincare</strong>One focused formula for each skin need, made for treatment rooms.</li>
       <li><strong>No-downtime peels</strong>Dewy Peels exfoliate gradually, so clients carry on as normal after treatment.</li>
       <li><strong>Official distributor</strong>Astera Skin Ventures is the official Boccini distributor for Singapore and Malaysia.</li>
-      <li><strong>Training and marketing support</strong>Hands-on product and protocol training for doctors and therapists, plus treatment menu copy, social visuals and in-clinic materials.</li>
+      <li><strong>Training and marketing support</strong>Hands-on product and protocol training for doctors and your team, plus treatment menu copy, social visuals and in-clinic materials.</li>
       <li><strong>Local stock</strong>Held in Singapore and delivered across Singapore and Malaysia.</li>
     </ul>
   </section>
@@ -327,8 +359,8 @@
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=111"></script>
-<script src="assets/layout.js?v=111"></script>
+<script src="assets/products.js?v=118"></script>
+<script src="assets/layout.js?v=118"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var grid = document.getElementById('cat-grid'), B = window.BOCCINI;

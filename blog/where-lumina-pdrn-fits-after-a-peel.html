@@ -2,6 +2,32 @@
 <html lang="en-SG">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\.me|api\.whatsapp\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{if(sessionStorage.getItem("bpt")){sessionStorage.removeItem("bpt");document.documentElement.classList.add("pt-in")}}catch(e){}</script>
 <base href="../">
@@ -12,7 +38,7 @@
 <meta property="og:title" content="Where Lumina PDRN fits after a peel">
 <meta property="og:description" content="Prep, boost, restore: how the booster and masks follow a Dewy Peel in one treatment sequence.">
 <meta property="og:url" content="https://www.astera.com.sg/blog/where-lumina-pdrn-fits-after-a-peel">
-<meta property="og:image" content="https://www.astera.com.sg/assets/campaign/pdrn.jpg">
+<meta property="og:image" content="https://www.astera.com.sg/assets/campaign/pdrn.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.astera.com.sg/blog/where-lumina-pdrn-fits-after-a-peel">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -23,10 +49,12 @@
 <meta name="theme-color" content="#1c2a4a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=111">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=111">
-<script src="assets/cms-media.js?v=111"></script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=118">
+<link rel="preload" as="style" href="assets/cms-fonts.css?v=118" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v=118"></noscript>
+<script defer src="assets/cms-media.js?v=118"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -96,7 +124,7 @@
     <h1 class="rv">Where Lumina PDRN fits after a peel</h1>
     <p class="post__dek rv d1">Prep, boost, restore: how the booster and masks follow a Dewy Peel in one treatment sequence.</p>
   </header>
-  <figure class="post__cover rv d1"><img src="assets/campaign/pdrn.jpg" alt=""></figure>
+  <figure class="post__cover rv d1"><img src="assets/campaign/pdrn.webp" alt=""></figure>
   <div class="post__body">
       <p>Lumina PDRN takes its name from polydeoxyribonucleotide, a chain of DNA fragments. It is a regenerative booster for damaged and aging skin, made to rebuild resilience after peels and laser.</p>
       <h2>What is inside</h2>
@@ -114,12 +142,12 @@
   </aside>
   <a class="post__next" href="blog/what-is-pdrn"><span>Next post</span><b>What is PDRN? A plain guide for clinics</b></a>
 </article>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.astera.com.sg/blog/where-lumina-pdrn-fits-after-a-peel#article", "headline": "Where Lumina PDRN fits after a peel", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "description": "Prep, boost, restore: how the booster and masks follow a Dewy Peel in one treatment sequence.", "image": "https://www.astera.com.sg/assets/campaign/pdrn.jpg", "inLanguage": "en-SG", "author": {"@id": "https://www.astera.com.sg/#organization"}, "publisher": {"@id": "https://www.astera.com.sg/#organization"}, "mainEntityOfPage": "https://www.astera.com.sg/blog/where-lumina-pdrn-fits-after-a-peel"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.astera.com.sg/blog/where-lumina-pdrn-fits-after-a-peel#article", "headline": "Where Lumina PDRN fits after a peel", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "description": "Prep, boost, restore: how the booster and masks follow a Dewy Peel in one treatment sequence.", "image": "https://www.astera.com.sg/assets/campaign/pdrn.webp", "inLanguage": "en-SG", "author": {"@id": "https://www.astera.com.sg/#organization"}, "publisher": {"@id": "https://www.astera.com.sg/#organization"}, "mainEntityOfPage": "https://www.astera.com.sg/blog/where-lumina-pdrn-fits-after-a-peel"}]}</script>
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=111"></script>
-<script src="assets/layout.js?v=111"></script>
+<script src="assets/products.js?v=118"></script>
+<script src="assets/layout.js?v=118"></script>
 <script>BOCCINI.reveal();</script>
 </body>
 </html>

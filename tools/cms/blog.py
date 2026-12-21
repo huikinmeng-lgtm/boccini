@@ -19,6 +19,34 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 POSTS = os.path.join(ROOT, "data", "posts.json")
 SITE = "https://www.astera.com.sg"
 
+# Google Analytics 4. Kept next to <meta charset> on every page this file writes, including posts published later.
+GA_TAG = """<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\\.me|api\\.whatsapp\\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
+"""
 
 def load():
     try:
@@ -149,16 +177,18 @@ def head(title, desc, base="", canonical="", image="", og_title="", kind="websit
 <html lang="en-SG">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+{GA_TAG}<meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{{if(sessionStorage.getItem("bpt")){{sessionStorage.removeItem("bpt");document.documentElement.classList.add("pt-in")}}}}catch(e){{}}</script>
 {base}<title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc, quote=True)}">
 {og}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
 <link rel="stylesheet" href="assets/site.css?v={v}">
-<link rel="stylesheet" href="assets/cms-fonts.css?v={v}">
-<script src="assets/cms-media.js?v={v}"></script>
+<link rel="preload" as="style" href="assets/cms-fonts.css?v={v}" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v={v}"></noscript>
+<script defer src="assets/cms-media.js?v={v}"></script>
 {org_ld()}</head>"""
 
 
@@ -262,7 +292,9 @@ def build():
 
 
 # the pages search engines should find; the product pages come from assets/products.js, the posts from data/posts.json
-PAGES = ["/", "/products", "/chemical-peels", "/skin-boosters", "/facial-masks", "/treatment-essentials", "/about", "/contact", "/blog"]
+PAGES = ["/", "/products", "/chemical-peels", "/skin-boosters", "/facial-masks", "/treatment-essentials", "/about", "/contact", "/blog", "/professional-skincare-distributor-singapore", "/needle-less-aesthetic-treatment-singapore", "/home-based-beauty-skincare-supplier-singapore"]
+# Simplified Chinese core pages live under /zh/. Blog stays English, so it is not mirrored here.
+ZH_PAGES = ["/zh", "/zh/products", "/zh/chemical-peels", "/zh/skin-boosters", "/zh/facial-masks", "/zh/treatment-essentials", "/zh/about", "/zh/contact", "/zh/professional-skincare-distributor-singapore", "/zh/needle-less-aesthetic-treatment-singapore", "/zh/home-based-beauty-skincare-supplier-singapore"]
 
 
 def sitemap(posts):
@@ -273,6 +305,8 @@ def sitemap(posts):
         ids = []
     urls = [f"  <url><loc>{SITE}{u}</loc></url>" for u in PAGES]
     urls += [f"  <url><loc>{SITE}/product?id={i}</loc></url>" for i in ids]
+    urls += [f"  <url><loc>{SITE}{u}</loc></url>" for u in ZH_PAGES]
+    urls += [f"  <url><loc>{SITE}/zh/product?id={i}</loc></url>" for i in ids]
     for p in posts:
         d = str(p.get("updated") or p.get("date") or "")[:10]
         lm = f"<lastmod>{d}</lastmod>" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) else ""

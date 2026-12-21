@@ -455,7 +455,7 @@ function viewEditor(url, focusKey) {
   const p = BYURL[url];
   if (!p) { view().innerHTML = '<div class="empty">That page was not found.</div>'; return; }
   const shared = url.startsWith("@");
-  const pvUrl = shared ? (p.file.includes("products.js") ? "/product.html?id=am" : "/index.html") : url === "/product.html" ? "/product.html?id=am" : url;
+  const pvUrl = shared ? (p.file.includes("product") ? "/product?id=am" : "/index.html") : url === "/product.html" ? "/product?id=am" : url;
   // group the boxes by section
   const groups = [];
   const meta = p.fields.filter(f => f.tag === "title" || f.tag === "meta");

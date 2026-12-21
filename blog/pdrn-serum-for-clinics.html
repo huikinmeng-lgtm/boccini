@@ -2,6 +2,32 @@
 <html lang="en-SG">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\.me|api\.whatsapp\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{if(sessionStorage.getItem("bpt")){sessionStorage.removeItem("bpt");document.documentElement.classList.add("pt-in")}}catch(e){}</script>
 <base href="../">
@@ -12,7 +38,7 @@
 <meta property="og:title" content="How clinics use a PDRN serum after peels, MTS and laser">
 <meta property="og:description" content="Where a topical PDRN serum or skin booster fits in a clinic treatment, what to check before you stock one, and a step-by-step protocol.">
 <meta property="og:url" content="https://www.astera.com.sg/blog/pdrn-serum-for-clinics">
-<meta property="og:image" content="https://www.astera.com.sg/assets/shoot/pdrn-white.jpg">
+<meta property="og:image" content="https://www.astera.com.sg/assets/shoot/pdrn-white.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.astera.com.sg/blog/pdrn-serum-for-clinics">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -23,10 +49,12 @@
 <meta name="theme-color" content="#1c2a4a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=111">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=111">
-<script src="assets/cms-media.js?v=111"></script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=118">
+<link rel="preload" as="style" href="assets/cms-fonts.css?v=118" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v=118"></noscript>
+<script defer src="assets/cms-media.js?v=118"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -96,9 +124,9 @@
     <h1 class="rv">How clinics use a PDRN serum after peels, MTS and laser</h1>
     <p class="post__dek rv d1">Where a topical PDRN serum or skin booster fits in a clinic treatment, what to check before you stock one, and a step-by-step protocol.</p>
   </header>
-  <figure class="post__cover rv d1"><img src="assets/shoot/pdrn-white.jpg" alt=""></figure>
+  <figure class="post__cover rv d1"><img src="assets/shoot/pdrn-white.webp" alt=""></figure>
   <div class="post__body">
-      <p><strong>A topical PDRN serum is used in clinics as the recovery step of a treatment: it goes on straight after a peel, alongside microneedling (MTS), or after laser, and the client then continues it at home.</strong> It is not an injection. It is a concentrate spread evenly over the skin, so therapists as well as doctors can use it.</p>
+      <p><strong>A topical PDRN serum is used in clinics as the recovery step of a treatment: it goes on straight after a peel, alongside microneedling (MTS), or after laser, and the client then continues it at home.</strong> It is not an injection. It is a concentrate spread evenly over the skin, so your team as well as doctors can use it.</p>
       <p>This guide is for clinics and skin professionals in Singapore deciding how to add PDRN to their menu. If you are new to the ingredient, start with <a href="blog/what-is-pdrn">What is PDRN?</a></p>
       <h2>Why clinics are adding PDRN</h2>
       <p>PDRN is now one of the most searched skincare ingredients in Singapore, and many clients have already heard of "salmon DNA" treatments. A topical PDRN step lets a clinic:</p>
@@ -122,7 +150,7 @@
       <p>They do different jobs. The serum or booster carries the active and goes on first. The mask goes on top to seal in hydration and support absorption. In the Boccini range, the PDRN is in the booster, and the masks are chosen for the skin in front of you.</p>
       <h2>Frequently asked questions</h2>
       <h3>Is a PDRN serum the same as a PDRN injection?</h3>
-      <p>No. A PDRN injection is a medical treatment given by a doctor. A topical PDRN serum or skin booster is spread over the skin, so it can be used by therapists in facials, after peels and alongside MTS, and by clients at home.</p>
+      <p>No. A PDRN injection is a medical treatment given by a doctor. A topical PDRN serum or skin booster is spread over the skin, so it can be used by your team in facials, after peels and alongside MTS, and by clients at home.</p>
       <h3>Can PDRN be used with microneedling?</h3>
       <p>Lumina Skin Booster PDRN is suitable for use alongside MTS treatments, and it may be used with beauty equipment to aid absorption.</p>
       <h3>How much Lumina PDRN is used per treatment?</h3>
@@ -141,12 +169,12 @@
   </aside>
   <a class="post__next" href="blog/what-is-a-skin-booster"><span>Next post</span><b>What is a skin booster? Injectable vs topical, explained for clinics</b></a>
 </article>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics#article", "headline": "How clinics use a PDRN serum after peels, MTS and laser", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "description": "Where a topical PDRN serum or skin booster fits in a clinic treatment, what to check before you stock one, and a step-by-step protocol.", "image": "https://www.astera.com.sg/assets/shoot/pdrn-white.jpg", "inLanguage": "en-SG", "author": {"@id": "https://www.astera.com.sg/#organization"}, "publisher": {"@id": "https://www.astera.com.sg/#organization"}, "mainEntityOfPage": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics"}, {"@type": "FAQPage", "@id": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics#faq", "url": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics", "inLanguage": "en-SG", "mainEntity": [{"@type": "Question", "name": "Is a PDRN serum the same as a PDRN injection?", "acceptedAnswer": {"@type": "Answer", "text": "No. A PDRN injection is a medical treatment given by a doctor. A topical PDRN serum or skin booster is spread over the skin, so it can be used by therapists in facials, after peels and alongside MTS, and by clients at home."}}, {"@type": "Question", "name": "Can PDRN be used with microneedling?", "acceptedAnswer": {"@type": "Answer", "text": "Lumina Skin Booster PDRN is suitable for use alongside MTS treatments, and it may be used with beauty equipment to aid absorption."}}, {"@type": "Question", "name": "How much Lumina PDRN is used per treatment?", "acceptedAnswer": {"@type": "Answer", "text": "3 ml, applied evenly over the whole face and left for 3 to 5 minutes. A 30 ml bottle gives about 10 treatments."}}, {"@type": "Question", "name": "What should follow a PDRN serum?", "acceptedAnswer": {"@type": "Answer", "text": "A mask. It supports deeper restoration and absorption. Choose the Spirulina Powder Mask for heat-stressed skin, the Hyocean Aquaring Mask for dehydrated or dry skin, or the Bifida Peptide Hydro Mask after MTS, laser or peels."}}, {"@type": "Question", "name": "Can clients use PDRN at home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lumina Skin Booster PDRN is for professional use and retail, so clients continue it daily at home between sessions."}}, {"@type": "Question", "name": "Who supplies Lumina PDRN in Singapore and Malaysia?", "acceptedAnswer": {"@type": "Answer", "text": "Astera Skin Ventures, the official Boccini distributor for Singapore and Malaysia, with stock held in Singapore and hands-on protocol training. Enquire for pricing and samples, or WhatsApp +65 8877 8133."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics#article", "headline": "How clinics use a PDRN serum after peels, MTS and laser", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "description": "Where a topical PDRN serum or skin booster fits in a clinic treatment, what to check before you stock one, and a step-by-step protocol.", "image": "https://www.astera.com.sg/assets/shoot/pdrn-white.webp", "inLanguage": "en-SG", "author": {"@id": "https://www.astera.com.sg/#organization"}, "publisher": {"@id": "https://www.astera.com.sg/#organization"}, "mainEntityOfPage": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics"}, {"@type": "FAQPage", "@id": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics#faq", "url": "https://www.astera.com.sg/blog/pdrn-serum-for-clinics", "inLanguage": "en-SG", "mainEntity": [{"@type": "Question", "name": "Is a PDRN serum the same as a PDRN injection?", "acceptedAnswer": {"@type": "Answer", "text": "No. A PDRN injection is a medical treatment given by a doctor. A topical PDRN serum or skin booster is spread over the skin, so it can be used by your team in facials, after peels and alongside MTS, and by clients at home."}}, {"@type": "Question", "name": "Can PDRN be used with microneedling?", "acceptedAnswer": {"@type": "Answer", "text": "Lumina Skin Booster PDRN is suitable for use alongside MTS treatments, and it may be used with beauty equipment to aid absorption."}}, {"@type": "Question", "name": "How much Lumina PDRN is used per treatment?", "acceptedAnswer": {"@type": "Answer", "text": "3 ml, applied evenly over the whole face and left for 3 to 5 minutes. A 30 ml bottle gives about 10 treatments."}}, {"@type": "Question", "name": "What should follow a PDRN serum?", "acceptedAnswer": {"@type": "Answer", "text": "A mask. It supports deeper restoration and absorption. Choose the Spirulina Powder Mask for heat-stressed skin, the Hyocean Aquaring Mask for dehydrated or dry skin, or the Bifida Peptide Hydro Mask after MTS, laser or peels."}}, {"@type": "Question", "name": "Can clients use PDRN at home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lumina Skin Booster PDRN is for professional use and retail, so clients continue it daily at home between sessions."}}, {"@type": "Question", "name": "Who supplies Lumina PDRN in Singapore and Malaysia?", "acceptedAnswer": {"@type": "Answer", "text": "Astera Skin Ventures, the official Boccini distributor for Singapore and Malaysia, with stock held in Singapore and hands-on protocol training. Enquire for pricing and samples, or WhatsApp +65 8877 8133."}}]}]}</script>
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=111"></script>
-<script src="assets/layout.js?v=111"></script>
+<script src="assets/products.js?v=118"></script>
+<script src="assets/layout.js?v=118"></script>
 <script>BOCCINI.reveal();</script>
 </body>
 </html>

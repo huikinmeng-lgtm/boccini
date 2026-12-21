@@ -2,6 +2,32 @@
 <html lang="en-SG">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\.me|api\.whatsapp\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
@@ -13,6 +39,9 @@
 <title>Professional Facial Masks for Post-Treatment Care | Boccini</title>
 <meta name="description" content="Spirulina Powder Mask, Hyocean Aquaring Mask and Bifida Peptide Hydro Mask: calming, hydrating and recovery masks for after peels, MTS and laser.">
 <link rel="canonical" href="https://www.astera.com.sg/facial-masks">
+<link rel="alternate" hreflang="en-SG" href="https://www.astera.com.sg/facial-masks">
+<link rel="alternate" hreflang="zh-Hans-SG" href="https://www.astera.com.sg/zh/facial-masks">
+<link rel="alternate" hreflang="x-default" href="https://www.astera.com.sg/facial-masks">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Boccini">
 <meta property="og:title" content="Professional Facial Masks for Post-Treatment Care">
@@ -23,10 +52,12 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=111">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=111">
-<script src="assets/cms-media.js?v=111"></script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=118">
+<link rel="preload" as="style" href="assets/cms-fonts.css?v=118" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v=118"></noscript>
+<script defer src="assets/cms-media.js?v=118"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -286,7 +317,7 @@
       <li><strong>Korean professional skincare</strong>One focused formula for each skin need, made for treatment rooms.</li>
       <li><strong>No-downtime peels</strong>Dewy Peels exfoliate gradually, so clients carry on as normal after treatment.</li>
       <li><strong>Official distributor</strong>Astera Skin Ventures is the official Boccini distributor for Singapore and Malaysia.</li>
-      <li><strong>Training and marketing support</strong>Hands-on product and protocol training for doctors and therapists, plus treatment menu copy, social visuals and in-clinic materials.</li>
+      <li><strong>Training and marketing support</strong>Hands-on product and protocol training for doctors and your team, plus treatment menu copy, social visuals and in-clinic materials.</li>
       <li><strong>Local stock</strong>Held in Singapore and delivered across Singapore and Malaysia.</li>
     </ul>
   </section>
@@ -300,8 +331,8 @@
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=111"></script>
-<script src="assets/layout.js?v=111"></script>
+<script src="assets/products.js?v=118"></script>
+<script src="assets/layout.js?v=118"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var grid = document.getElementById('cat-grid'), B = window.BOCCINI;

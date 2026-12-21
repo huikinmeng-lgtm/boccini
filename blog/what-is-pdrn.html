@@ -2,6 +2,32 @@
 <html lang="en-SG">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5JLJQE5Y1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5JLJQE5Y1F');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target, a = el && el.closest && el.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', ev = '';
+    if (a.classList.contains('wa') || /wa\.me|api\.whatsapp\.com/i.test(h)) ev = 'whatsapp_click';
+    else if (/^tel:/i.test(h)) ev = 'phone_click';
+    else if (/^mailto:/i.test(h)) ev = 'email_click';
+    if (ev) gtag('event', ev, { link_url: a.href, transport_type: 'beacon' });
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'enq') return;
+    var name = f.elements.name, email = f.elements.email;
+    if (name && email && name.value.trim() && email.value.trim()) gtag('event', 'generate_lead', { method: 'enquiry_form', transport_type: 'beacon' });
+  });
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{if(sessionStorage.getItem("bpt")){sessionStorage.removeItem("bpt");document.documentElement.classList.add("pt-in")}}catch(e){}</script>
 <base href="../">
@@ -12,7 +38,7 @@
 <meta property="og:title" content="What is PDRN? A plain guide for clinics">
 <meta property="og:description" content="PDRN (polydeoxyribonucleotide) is a chain of DNA fragments, usually from salmon. What it is, how it differs from PN, and how clinics use it in skincare.">
 <meta property="og:url" content="https://www.astera.com.sg/blog/what-is-pdrn">
-<meta property="og:image" content="https://www.astera.com.sg/assets/story/cells-wide.jpg">
+<meta property="og:image" content="https://www.astera.com.sg/assets/story/cells-wide.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.astera.com.sg/blog/what-is-pdrn">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -23,10 +49,12 @@
 <meta name="theme-color" content="#1c2a4a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=111">
-<link rel="stylesheet" href="assets/cms-fonts.css?v=111">
-<script src="assets/cms-media.js?v=111"></script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0&family=DM+Sans:opsz,wght@9..40,300..600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=118">
+<link rel="preload" as="style" href="assets/cms-fonts.css?v=118" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/cms-fonts.css?v=118"></noscript>
+<script defer src="assets/cms-media.js?v=118"></script>
 <script type="application/ld+json" id="org-ld">
 {
  "@context": "https://schema.org",
@@ -96,7 +124,7 @@
     <h1 class="rv">What is PDRN? A plain guide for clinics</h1>
     <p class="post__dek rv d1">PDRN (polydeoxyribonucleotide) is a chain of DNA fragments, usually from salmon. What it is, how it differs from PN, and how clinics use it in skincare.</p>
   </header>
-  <figure class="post__cover rv d1"><img src="assets/story/cells-wide.jpg" alt=""></figure>
+  <figure class="post__cover rv d1"><img src="assets/story/cells-wide.webp" alt=""></figure>
   <div class="post__body">
       <p><strong>PDRN stands for polydeoxyribonucleotide: a chain of small DNA fragments, usually purified from salmon or trout.</strong> In skincare and aesthetics it is used to support skin repair and renewal. It is injected by doctors in some treatments, and it is also formulated into topical serums and boosters that clinics apply after peels, microneedling (MTS) and laser.</p>
       <p>PDRN is one of the fastest-growing ingredient searches in Singapore. Clients now ask for it by name, so this guide covers what PDRN means, where it comes from, how it differs from PN, and where a topical PDRN booster fits in a clinic treatment.</p>
@@ -119,7 +147,7 @@
       <ul><li>Supporting skin renewal and recovery after resurfacing treatments</li><li>Supporting collagen activity in ageing skin</li><li>Improving resilience in skin that has been stressed by procedures, sun or heat</li></ul>
       <p>These are the roles PDRN plays in a formula. How well a product performs depends on its concentration and the ingredients around it.</p>
       <h2>Injected PDRN vs topical PDRN</h2>
-      <p>Injectable PDRN and PN are medical treatments carried out by doctors. Topical PDRN is different: it is a concentrate applied evenly over the skin, which therapists and doctors can use in a facial, after a peel, alongside MTS, or as home care between sessions.</p>
+      <p>Injectable PDRN and PN are medical treatments carried out by doctors. Topical PDRN is different: it is a concentrate applied evenly over the skin, which your team and doctors can use in a facial, after a peel, alongside MTS, or as home care between sessions.</p>
       <p>For clinics, topical PDRN has two practical uses. It adds a recovery step to treatments you already run, and it gives clients a product to continue at home, which supports retail.</p>
       <h2>How Boccini uses PDRN</h2>
       <p><a href="product?id=pdrn">Lumina Skin Booster PDRN</a> is a Korean professional concentrate with <strong>PDRN at 10,000 ppm (1%)</strong>, Lactobacillus and Bifida ferment lysate, and a complex of 7 peptides. It is made for damaged and ageing skin, and for recovery after peels or laser.</p>
@@ -147,12 +175,12 @@
   </aside>
   <a class="post__next" href="blog/pdrn-serum-for-clinics"><span>Next post</span><b>How clinics use a PDRN serum after peels, MTS and laser</b></a>
 </article>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.astera.com.sg/blog/what-is-pdrn#article", "headline": "What is PDRN? A plain guide for clinics", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "description": "PDRN (polydeoxyribonucleotide) is a chain of DNA fragments, usually from salmon. What it is, how it differs from PN, and how clinics use it in skincare.", "image": "https://www.astera.com.sg/assets/story/cells-wide.jpg", "inLanguage": "en-SG", "author": {"@id": "https://www.astera.com.sg/#organization"}, "publisher": {"@id": "https://www.astera.com.sg/#organization"}, "mainEntityOfPage": "https://www.astera.com.sg/blog/what-is-pdrn"}, {"@type": "FAQPage", "@id": "https://www.astera.com.sg/blog/what-is-pdrn#faq", "url": "https://www.astera.com.sg/blog/what-is-pdrn", "inLanguage": "en-SG", "mainEntity": [{"@type": "Question", "name": "What does PDRN stand for?", "acceptedAnswer": {"@type": "Answer", "text": "PDRN stands for polydeoxyribonucleotide, a chain of purified DNA fragments. It is often called salmon DNA because most PDRN is extracted from salmon or trout."}}, {"@type": "Question", "name": "Is PDRN the same as salmon DNA?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly, yes. PDRN is a purified fraction of DNA, usually taken from salmon-family fish. \"Salmon DNA\" is the everyday name for it, though some PDRN now comes from other sources."}}, {"@type": "Question", "name": "What is the difference between PDRN and PN?", "acceptedAnswer": {"@type": "Answer", "text": "Both are fish-derived DNA. PDRN has shorter chains and is mainly used for repair and renewal. PN (polynucleotide) has longer chains, forms a thicker gel and is mostly used in injectable skin boosters."}}, {"@type": "Question", "name": "Is PDRN only available as an injection?", "acceptedAnswer": {"@type": "Answer", "text": "No. Injectable PDRN is a medical treatment given by doctors, but PDRN is also used in topical serums and boosters. These are applied over the skin in a facial, after a peel or alongside MTS, and can be used at home."}}, {"@type": "Question", "name": "How much PDRN is in Lumina Skin Booster PDRN?", "acceptedAnswer": {"@type": "Answer", "text": "10,000 ppm, which is 1%, together with Lactobacillus and Bifida ferment lysate and 7 peptides."}}, {"@type": "Question", "name": "Where can clinics buy PDRN skin boosters in Singapore?", "acceptedAnswer": {"@type": "Answer", "text": "Astera Skin Ventures is the official Boccini distributor for Singapore and Malaysia and supplies clinics and skin professionals. Enquire for protocols, pricing and samples, or WhatsApp +65 8877 8133."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.astera.com.sg/blog/what-is-pdrn#article", "headline": "What is PDRN? A plain guide for clinics", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "description": "PDRN (polydeoxyribonucleotide) is a chain of DNA fragments, usually from salmon. What it is, how it differs from PN, and how clinics use it in skincare.", "image": "https://www.astera.com.sg/assets/story/cells-wide.webp", "inLanguage": "en-SG", "author": {"@id": "https://www.astera.com.sg/#organization"}, "publisher": {"@id": "https://www.astera.com.sg/#organization"}, "mainEntityOfPage": "https://www.astera.com.sg/blog/what-is-pdrn"}, {"@type": "FAQPage", "@id": "https://www.astera.com.sg/blog/what-is-pdrn#faq", "url": "https://www.astera.com.sg/blog/what-is-pdrn", "inLanguage": "en-SG", "mainEntity": [{"@type": "Question", "name": "What does PDRN stand for?", "acceptedAnswer": {"@type": "Answer", "text": "PDRN stands for polydeoxyribonucleotide, a chain of purified DNA fragments. It is often called salmon DNA because most PDRN is extracted from salmon or trout."}}, {"@type": "Question", "name": "Is PDRN the same as salmon DNA?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly, yes. PDRN is a purified fraction of DNA, usually taken from salmon-family fish. \"Salmon DNA\" is the everyday name for it, though some PDRN now comes from other sources."}}, {"@type": "Question", "name": "What is the difference between PDRN and PN?", "acceptedAnswer": {"@type": "Answer", "text": "Both are fish-derived DNA. PDRN has shorter chains and is mainly used for repair and renewal. PN (polynucleotide) has longer chains, forms a thicker gel and is mostly used in injectable skin boosters."}}, {"@type": "Question", "name": "Is PDRN only available as an injection?", "acceptedAnswer": {"@type": "Answer", "text": "No. Injectable PDRN is a medical treatment given by doctors, but PDRN is also used in topical serums and boosters. These are applied over the skin in a facial, after a peel or alongside MTS, and can be used at home."}}, {"@type": "Question", "name": "How much PDRN is in Lumina Skin Booster PDRN?", "acceptedAnswer": {"@type": "Answer", "text": "10,000 ppm, which is 1%, together with Lactobacillus and Bifida ferment lysate and 7 peptides."}}, {"@type": "Question", "name": "Where can clinics buy PDRN skin boosters in Singapore?", "acceptedAnswer": {"@type": "Answer", "text": "Astera Skin Ventures is the official Boccini distributor for Singapore and Malaysia and supplies clinics and skin professionals. Enquire for protocols, pricing and samples, or WhatsApp +65 8877 8133."}}]}]}</script>
 
 <div id="footer"></div>
 
-<script src="assets/products.js?v=111"></script>
-<script src="assets/layout.js?v=111"></script>
+<script src="assets/products.js?v=118"></script>
+<script src="assets/layout.js?v=118"></script>
 <script>BOCCINI.reveal();</script>
 </body>
 </html>

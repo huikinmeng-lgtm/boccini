@@ -2,6 +2,15 @@
  "cleanUrls": true,
  "headers": [
   {
+   "source": "/assets/(.*)\\.(css|js)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
    "source": "/assets/(bottles|bg|campaign|people|story|hero|video|shoot)/(.*)",
    "headers": [
     {
@@ -41,5 +50,37 @@
     }
    ]
   }
+ ],
+ "rewrites": [
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "pdrn"}], "destination": "/product-pages/pdrn"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "am"}], "destination": "/product-pages/am"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "sb"}], "destination": "/product-pages/sb"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "el"}], "destination": "/product-pages/el"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "or"}], "destination": "/product-pages/or"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "spirulina"}], "destination": "/product-pages/spirulina"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "hyocean"}], "destination": "/product-pages/hyocean"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "hydrating"}], "destination": "/product-pages/hydrating"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "radiance"}], "destination": "/product-pages/radiance"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "hydromask"}], "destination": "/product-pages/hydromask"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "cleanser"}], "destination": "/product-pages/cleanser"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "marine"}], "destination": "/product-pages/marine"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "azulene"}], "destination": "/product-pages/azulene"},
+  {"source": "/product", "has": [{"type": "query", "key": "id", "value": "neugel"}], "destination": "/product-pages/neugel"},
+  {"source": "/product", "destination": "/product-pages/am"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "pdrn"}], "destination": "/zh/product-pages/pdrn"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "am"}], "destination": "/zh/product-pages/am"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "sb"}], "destination": "/zh/product-pages/sb"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "el"}], "destination": "/zh/product-pages/el"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "or"}], "destination": "/zh/product-pages/or"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "spirulina"}], "destination": "/zh/product-pages/spirulina"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "hyocean"}], "destination": "/zh/product-pages/hyocean"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "hydrating"}], "destination": "/zh/product-pages/hydrating"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "radiance"}], "destination": "/zh/product-pages/radiance"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "hydromask"}], "destination": "/zh/product-pages/hydromask"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "cleanser"}], "destination": "/zh/product-pages/cleanser"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "marine"}], "destination": "/zh/product-pages/marine"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "azulene"}], "destination": "/zh/product-pages/azulene"},
+  {"source": "/zh/product", "has": [{"type": "query", "key": "id", "value": "neugel"}], "destination": "/zh/product-pages/neugel"},
+  {"source": "/zh/product", "destination": "/zh/product-pages/am"}
  ]
 }
