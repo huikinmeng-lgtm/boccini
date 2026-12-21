@@ -1,0 +1,132 @@
+{
+ "am": {
+  "kind": "PHA peel for sensitive skin",
+  "faqs": [
+   ["Is PHA the most gentle exfoliator?", "PHA is widely regarded as the gentlest of the exfoliating acids. Its molecules are larger than those of glycolic or lactic acid, so it works more slowly and closer to the surface. AM Pro uses 10% gluconolactone, a PHA, with lactobionic acid at pH 3.26."],
+   ["How is this PHA peel used in a treatment?", "Double cleanse and pat the skin dry. Brush on 1.5 ml from the T-zone to the U-zone and cheeks, leave for 7 to 10 minutes, then neutralise with Dewy Neu Gel. For sensitive skin, use AM Pro on its own at the first session and build up gradually."],
+   ["Is there downtime after AM Pro?", "No. AM Pro exfoliates gradually and keeps skin comfortable, so clients carry on as normal afterwards with no recovery days to plan around."]
+  ],
+  "links": [["All Dewy Peels compared", "/chemical-peels"], ["A guide to acids and choosing a peel", "/blog/chemical-peel-guide-for-clinics"]]
+ },
+ "sb": {
+  "kind": "Salicylic acid peel for oily skin",
+  "faqs": [
+   ["Which peel suits an acne facial?", "For an acne facial on oily, breakout-prone or congested skin, use SB Pro. It pairs salicylic acid, a BHA that dissolves in oil, with glycolic acid. Layer AM Pro and EL Pro first, then brush SB Pro over all zones and again on the congested areas."],
+   ["How strong is this salicylic acid peel?", "SB Pro is a 5% salicylic and glycolic acid complex at pH 3.37. It is for professional use, left on for 7 to 10 minutes and then neutralised with Dewy Neu Gel."],
+   ["How many sessions does oily skin need?", "The Dewy Peel protocol suggests 4 to 6 sessions, 4 weeks apart, for oily skin, then a maintenance session every 4 weeks. It is a no-downtime peel, so clients carry on as normal after each one."],
+   ["Who should not have a salicylic acid peel?", "Do not use SB Pro during pregnancy or breastfeeding, or on anyone allergic to salicylates. Patch test on the first visit."]
+  ],
+  "links": [["All Dewy Peels compared", "/chemical-peels"]]
+ },
+ "el": {
+  "kind": "Lactic acid peel for fine lines",
+  "faqs": [
+   ["What does a lactic acid peel do?", "Lactic acid is an AHA that exfoliates the surface of the skin and also helps it hold water. EL Pro uses 20% lactic acid with glycolic acid at pH 3.13 to soften fine lines and smooth texture while keeping skin hydrated."],
+   ["How does EL Pro fit an anti aging facial?", "In an anti aging facial, apply AM Pro as the base layer, then EL Pro over the full face. Neutralise with Dewy Neu Gel, infuse Lumina PDRN and finish with a mask. The protocol suggests 4 to 6 sessions, 4 weeks apart."],
+   ["Is there downtime after a lactic acid peel like this?", "No. EL Pro exfoliates gradually and keeps skin hydrated, so clients carry on as normal afterwards."]
+  ],
+  "links": [["All Dewy Peels compared", "/chemical-peels"]]
+ },
+ "or": {
+  "kind": "Chemical peel for pigmentation",
+  "faqs": [
+   ["What chemical peel is best for hyperpigmentation?", "The right peel depends on the skin and the kind of pigmentation, so your skin professional chooses. In the Dewy Peel range it is OR Pro, a 10% mandelic and tranexamic acid complex at pH 3.07 made for pigmentation, uneven tone and dullness."],
+   ["How is OR Pro applied to pigmented areas?", "Layer AM Pro and EL Pro first, then brush OR Pro over all zones and again on the pigmented areas. Leave for 7 to 10 minutes and neutralise with Dewy Neu Gel."],
+   ["How many sessions does pigmentation need?", "The Dewy Peel protocol suggests 6 sessions, 4 weeks apart, then maintenance every 4 weeks. Tone evens out gradually over the course. It is a no-downtime peel, so clients carry on as normal after each session."]
+  ],
+  "links": [["All Dewy Peels compared", "/chemical-peels"]]
+ },
+ "neugel": {
+  "kind": "Chemical peel neutralizer gel",
+  "faqs": [
+   ["What is a good neutralizer for chemical peels?", "One made for the peel you are using, that brings the skin's pH back into balance and is easy to remove. Dewy Neu Gel is the pH-balancing neutraliser for the Dewy Peel Series, with chamomile, centella, beta-glucan and green tea."],
+   ["How do you neutralise a Dewy Peel?", "Apply 5 ml (2 pumps) of Dewy Neu Gel over the peel, massage in gentle circles for 3 minutes, then wipe off. Tone, then infuse Lumina PDRN."],
+   ["How many treatments does one bottle give?", "About 36. Each 180 ml bottle holds 36 uses at 5 ml per treatment."]
+  ],
+  "links": [["All Dewy Peels compared", "/chemical-peels"], ["What makes a peel no-downtime", "/blog/what-makes-a-peel-no-downtime"]]
+ },
+ "pdrn": {
+  "kind": "PDRN ampoule for microneedling and peels",
+  "faqs": [
+   ["How to use PDRN ampoule serum?", "In clinic, apply 3 ml of Lumina PDRN evenly over the whole face after toning and leave for 3 to 5 minutes, then follow with a mask. One 30 ml bottle gives about 10 treatments. Clients can continue it daily at home."],
+   ["Can it be used as an MTS skin booster?", "Yes. Lumina PDRN is suitable for use alongside MTS (microneedling) treatments. It is a topical concentrate for the skin surface and is not an injectable. Injectable skin boosters are a medical treatment given by a doctor."],
+   ["Can it be used in an electroporation facial?", "Lumina PDRN may be used with beauty equipment to aid absorption. For an electroporation skin booster step, follow your device maker's instructions and ask us for the protocol before you start."],
+   ["Can you use it in a lifting facial?", "A lifting facial works through massage or a device, and a serum does not lift the skin by itself. Lumina PDRN can be the booster step in that facial. It supports collagen activity and may be used with beauty equipment to aid absorption."],
+   ["How much PDRN does it contain?", "10,000 ppm, which is 1%, together with Lactobacillus and Bifida ferment lysate and a complex of 7 peptides."]
+  ],
+  "links": [["All Lumina skin boosters", "/skin-boosters"], ["What is PDRN?", "/blog/what-is-pdrn"], ["PDRN after peels, MTS and laser", "/blog/pdrn-serum-for-clinics"]]
+ },
+ "hydrating": {
+  "kind": "Hydrating skin booster with beta-glucan",
+  "faqs": [
+   ["What does a hydrating skin booster do?", "It replenishes water in dry skin and supports the barrier that keeps it there. This one is a topical concentrate with beta-glucan, 5 centella extracts, sodium hyaluronate and panthenol. It is applied over the skin and is not injected."],
+   ["How do you use it in a hydrating facial?", "Cleanse, tone, then spread it evenly over the face and finish with the Hyocean Aquaring Mask or the Bifida Peptide Hydro Mask. For dry or sensitive skin, a Dewy Peel AM Pro step can come first."],
+   ["When should clients start before MTS, peels or laser?", "One week before, used consistently, to prepare the skin. It is for professional use and retail, so clients can carry on with it at home."]
+  ],
+  "links": [["All Lumina skin boosters", "/skin-boosters"]]
+ },
+ "radiance": {
+  "kind": "Brightening serum for pigmentation",
+  "faqs": [
+   ["What is in this pigmentation serum?", "Niacinamide and pomegranate seed extract, with dragon fruit and loquat leaf extracts. Together they target dullness and pigmentation, help counter oxidative damage and restore clarity."],
+   ["How does it fit a brightening facial?", "In a brightening facial, peel with Dewy Peel OR Pro, neutralise, tone, then apply Lumina Radiance Brightening evenly and finish with a mask. Both formulas are made for pigmentation, uneven tone and dullness."],
+   ["Can it be used with MTS?", "Yes. It is suitable for use alongside MTS treatments. It is a topical concentrate and is not an injectable."]
+  ],
+  "links": [["All Lumina skin boosters", "/skin-boosters"]]
+ },
+ "spirulina": {
+  "kind": "Spirulina face mask for treatment rooms",
+  "faqs": [
+   ["What does a spirulina face mask do?", "This mask hydrates deeply, calms heat-stressed skin and refines the look of pores. It combines spirulina with centella, chamomile, yarrow and hydrolyzed collagen."],
+   ["How do you mix the powder?", "Mix the powder with water at 1 : 1.2, spread a thick, even layer over the whole face and remove after 15 minutes."],
+   ["Where does it come in a Dewy Peel treatment?", "Last. It is step 7, the finishing mask: infuse Lumina PDRN first, then seal it in with the mask."]
+  ],
+  "links": [["All professional masks", "/facial-masks"], ["Where the booster and mask fit after a peel", "/blog/where-lumina-pdrn-fits-after-a-peel"]]
+ },
+ "hyocean": {
+  "kind": "Collagen face mask for clinics",
+  "faqs": [
+   ["What does a collagen face mask do?", "Hydrolyzed collagen conditions the skin surface and helps it hold moisture. The Hyocean Aquaring Mask gives sustained hydration, supports the barrier and leaves skin smoother and more supple."],
+   ["How is the Hyocean mask used?", "Mix the powder with water at 1 : 1.2, apply a thick, even layer over the whole face and remove after 15 minutes. Use it after a peel or booster."],
+   ["Hyocean or Spirulina: which mask should you choose?", "Choose Hyocean for dehydrated or dry skin that needs lasting moisture, for example in a hydrating facial. Choose the Spirulina Powder Mask to calm heat-stressed skin."]
+  ],
+  "links": [["All professional masks", "/facial-masks"]]
+ },
+ "hydromask": {
+  "kind": "Post-laser sheet mask",
+  "faqs": [
+   ["What mask can you use after laser?", "The Bifida Peptide Hydro Mask is made for this step. It is a coconut-pulp sheet mask with beta-glucan, 5 algae extracts and lactobacillus ferment lysate, used after laser, MTS, water light or chemical peels."],
+   ["How long do you leave it on?", "10 to 20 minutes. It also helps the absorption of serums applied beforehand, so apply Lumina PDRN first."],
+   ["Which skin does it suit?", "Sensitive, dry and heat-stressed skin that needs hydration and comfort."]
+  ],
+  "links": [["All professional masks", "/facial-masks"], ["PDRN after peels, MTS and laser", "/blog/pdrn-serum-for-clinics"]]
+ },
+ "cleanser": {
+  "kind": "Professional facial cleanser, 1000 ml",
+  "faqs": [
+   ["What makes a good professional facial cleanser?", "It should clean thoroughly without disrupting the barrier, suit every client and come in a size that lasts. This foam uses artemisia, witch hazel, sophora and tea tree extracts and comes in 1000 ml."],
+   ["Does it suit both oily and dry skin?", "Yes. It suits all skin types. It regulates oil and calms the skin while cleaning, and leaves it comfortable."],
+   ["When is it used in a facial?", "First. Cleanse with it before any facial or Dewy Peel, then tone with Marine Soft Skin."],
+   ["Where can clinics and salons buy products for facial treatment in Singapore?", "Astera Skin Ventures is the official Boccini distributor for Singapore and Malaysia. It supplies the cleanser, toner, peels, boosters and masks for a full facial treatment. Enquire for protocols, pricing and samples, or WhatsApp +65 8877 8133."]
+  ],
+  "links": [["All treatment essentials", "/treatment-essentials"]]
+ },
+ "marine": {
+  "kind": "Marine toner for sensitive skin",
+  "faqs": [
+   ["What does a marine toner do?", "It rebalances the skin's pH after cleansing and adds light hydration with minerals and trace elements. Marine Soft Skin contains sea water, ceramide NP, panthenol and marine algae extracts."],
+   ["How do you use it on sensitive skin?", "Apply it as a wet compress with gauze or a cotton pad. It also works as a hydrating mist, or mixed into a soft mask powder."],
+   ["What size does it come in?", "1000 ml, for professional use."]
+  ],
+  "links": [["All treatment essentials", "/treatment-essentials"]]
+ },
+ "azulene": {
+  "kind": "Azulene gel with ectoin, 1000 ml",
+  "faqs": [
+   ["What does azulene do for skin?", "Azulene is a blue compound linked with chamomile and used in skincare to soothe. Dewy Glow uses guaiazulene, a form of azulene, with ectoin, 6 centella extracts and chamomile to cool and calm sensitive or heat-stressed skin."],
+   ["Can azulene gel be used after laser?", "Yes. Dewy Glow Azulene Gel is used as a cooling, hydrating mask after laser treatment or sun exposure. Apply it evenly after cleansing and toning."],
+   ["Can it be used as an ultrasonic gel?", "Yes. It can be used as an ultrasonic gel during treatments, or left on overnight as a mask."]
+  ],
+  "links": [["All treatment essentials", "/treatment-essentials"], ["Needle-less treatments", "/needle-less-aesthetic-treatment-singapore"]]
+ }
+}

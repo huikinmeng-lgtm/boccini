@@ -4,8 +4,8 @@
   if(!window.BOCCINI||!/^\/zh(\/|$)/.test(location.pathname)) return;
   const ZH={
     pdrn:{
-      seoTitle:'Lumina PDRN 肌底精华，PDRN 10,000 ppm | Boccini',
-      seoDesc:'含 PDRN 10,000 ppm、益生菌发酵溶胞物与 7 种肽的修护肌底精华，适合受损与熟龄肌，以及焕肤或激光后的恢复护理。',
+      seoTitle:'Lumina PDRN 安瓶精华，10,000 ppm，可搭配微针 | Boccini',
+      seoDesc:'PDRN 10,000 ppm 安瓶精华，含益生菌发酵溶胞物与 7 种肽。可搭配 MTS 微针，或用于焕肤与激光后的恢复护理。新加坡诊所供应。',
       benefits:[['helix','再生修护'],['mesh','胶原支持'],['pulse','术后恢复']],
       series:'Lumina', line:'Lumina Skin Booster', name:'PDRN', title:'Lumina Skin Booster — PDRN',
       short:'针对受损与熟龄肌的修护精华。PDRN 与益生菌溶胞物，帮助焕肤与激光后重建肌肤韧性。',
@@ -17,7 +17,7 @@
       spec1:'受损 · 熟龄', spec2:'PDRN 10,000 ppm'
     },
     am:{
-      seoTitle:'Dewy Peel AM Pro：敏感肌温和 PHA 焕肤 | Boccini',
+      seoTitle:'敏感肌 PHA 焕肤：Dewy Peel AM Pro | Boccini',
       seoDesc:'以葡糖酸内酯（PHA）与乳糖酸配制的温和焕肤，适合敏感、干燥与屏障受损肌。细化肤质而不刺激。专业护理使用。',
       tag:'无恢复期焕肤',
       benefits:[['leaf','舒缓'],['shield','屏障'],['drop','保湿']],
@@ -31,7 +31,7 @@
       spec1:'敏感 · 干燥', spec2:'葡糖酸内酯 PHA'
     },
     sb:{
-      seoTitle:'Dewy Peel SB Pro：油痘肌水杨酸焕肤 | Boccini',
+      seoTitle:'油性肌水杨酸焕肤：Dewy Peel SB Pro | Boccini',
       seoDesc:'水杨酸（BHA）与甘醇酸（AHA）焕肤，适合油性、易痘与毛孔堵塞肌。疏通毛孔并调节油脂。用于诊所痘肌护理流程。',
       tag:'无恢复期焕肤',
       benefits:[['pores','净澈毛孔'],['oil','控油'],['layers','细致肤质']],
@@ -45,7 +45,7 @@
       spec1:'油性 · 易痘', spec2:'水杨酸 + 甘醇酸'
     },
     el:{
-      seoTitle:'Dewy Peel EL Pro：细纹乳酸焕肤 | Boccini',
+      seoTitle:'细纹乳酸焕肤：Dewy Peel EL Pro | Boccini',
       seoDesc:'乳酸与甘醇酸焕肤，适合熟龄与缺水肌。柔化细纹并维持水润。中等强度的专业焕肤方案。',
       tag:'无恢复期焕肤',
       benefits:[['waves','柔滑'],['drop','保湿'],['sparkle','光泽']],
@@ -59,34 +59,34 @@
       spec1:'熟龄 · 缺水', spec2:'乳酸 + 甘醇酸'
     },
     or:{
-      seoTitle:'Dewy Peel OR Pro：色沉扁桃酸焕肤 | Boccini',
-      seoDesc:'扁桃酸与传明酸焕肤，针对色沉、肤色不均与暗沉。经多次护理逐步提亮。用于亮肤流程。',
+      seoTitle:'色沉杏仁酸焕肤：Dewy Peel OR Pro | Boccini',
+      seoDesc:'杏仁酸（扁桃酸）与传明酸化学焕肤，针对色沉、肤色不均与暗沉。无恢复期，经多次护理逐步提亮。用于亮肤流程。',
       tag:'无恢复期焕肤',
       benefits:[['sun','均匀肤色'],['sparkle','提亮'],['leaf','舒适']],
       series:'Dewy Peel', line:'Dewy Peel Series', name:'OR Pro', title:'Dewy Peel Series — OR Pro',
-      short:'扁桃酸与传明酸温和均匀肤色、减轻暗沉，经多次护理逐步见效。',
-      long:'结合扁桃酸与传明酸的双重配方，针对色沉、肤色不均与暗沉。在维持舒适与清透的同时，支持逐步提亮。',
+      short:'杏仁酸与传明酸温和均匀肤色、减轻暗沉，经多次护理逐步见效。',
+      long:'结合杏仁酸（扁桃酸）与传明酸的双重配方，针对色沉、肤色不均与暗沉。在维持舒适与清透的同时，支持逐步提亮。',
       suited:['色素沉着','肤色不均','暗沉肌'],
-      ingredients:['扁桃酸（AHA）','传明酸'],
+      ingredients:['杏仁酸（AHA）','传明酸'],
       feel:'更亮、更均匀，肤质也更细致',
       apply:'清洁后均匀涂抹。适合色沉护理或亮肤流程。可在多次护理中逐步校正肤色。',
-      spec1:'色沉 · 暗沉', spec2:'扁桃酸 + 传明酸'
+      spec1:'色沉 · 暗沉', spec2:'杏仁酸 + 传明酸'
     },
     spirulina:{
-      seoTitle:'螺旋藻粉膜：护理后舒缓面膜 | Boccini',
-      seoDesc:'含螺旋藻、积雪草、洋甘菊与水解胶原的粉状面膜。舒缓焕肤或肌底精华后的热应激与泛红。诊所专业使用。',
+      seoTitle:'螺旋藻面膜粉：护理室专用 | Boccini',
+      seoDesc:'含螺旋藻、积雪草、洋甘菊与水解胶原的粉状面膜。焕肤或肌底精华后补水，舒缓受热肌肤。诊所专业使用。',
       benefits:[['leaf','舒缓'],['drop','保湿'],['pulse','恢复']],
       series:'Mask', line:'Treatment Mask', name:'Spirulina Powder Mask', title:'Spirulina Powder Mask',
-      short:'深层补水，舒缓护理后发热的肌肤，并安定泛红。',
-      long:'深层补水，同时舒缓热应激肌肤，减轻可见泛红与不适。支持肌肤恢复，巩固自然再生，让肤况更平衡、更安定。',
-      suited:['护理后肌肤','泛红','热应激肌'],
+      short:'深层补水，舒缓护理后发热的肌肤，恢复舒适。',
+      long:'深层补水，同时舒缓热应激肌肤，恢复舒适。支持肌肤恢复，巩固自然再生，让肤况更平衡、更安定。',
+      suited:['护理后肌肤','热应激肌','缺水肌'],
       ingredients:['螺旋藻粉','积雪草提取物','洋甘菊提取物','水解胶原','蓍草花提取物'],
       feel:'安定、细致，看起来也更修复',
       apply:'将粉末调匀后敷于焕肤或肌底精华之后，帮助降温、舒缓并支持恢复。',
-      spec1:'护理后 · 泛红', spec2:'螺旋藻 + 积雪草'
+      spec1:'护理后 · 热应激', spec2:'螺旋藻 + 积雪草'
     },
     hyocean:{
-      seoTitle:'Hyocean Aquaring Mask：保湿胶原面膜 | Boccini',
+      seoTitle:'诊所胶原面膜：Hyocean Aquaring Mask | Boccini',
       seoDesc:'水解胶原面膜，提供持续保湿与屏障支持。用于焕肤或肌底精华之后的缺水或干燥肌。专业护理使用。',
       benefits:[['drop','保湿'],['shield','屏障'],['waves','柔滑']],
       series:'Mask', line:'Treatment Mask', name:'Hyocean Aquaring Mask', title:'Hyocean Aquaring Mask',
@@ -99,7 +99,7 @@
       spec1:'缺水 · 干燥', spec2:'水解胶原'
     },
     hydrating:{
-      seoTitle:'Lumina Ultra Hydrating 肌底精华 | Boccini',
+      seoTitle:'保湿肌底精华：Lumina Ultra Hydrating | Boccini',
       seoDesc:'含 β-葡聚糖、5 种积雪草提取物、透明质酸钠与泛醇的屏障保湿精华。适合干燥、敏感肌；建议在 MTS 或焕肤前一周开始使用。',
       benefits:[['drop','深层保湿'],['shield','屏障防护'],['waves','弹性']],
       series:'Lumina', line:'Lumina Skin Booster', name:'Ultra Hydrating', title:'Lumina Skin Booster — Ultra Hydrating',
@@ -112,7 +112,7 @@
       spec1:'干燥 · 敏感', spec2:'β-葡聚糖 + 积雪草'
     },
     radiance:{
-      seoTitle:'Lumina Radiance Brightening 亮肤肌底精华 | Boccini',
+      seoTitle:'淡化色沉亮肤精华：Lumina Radiance | Boccini',
       seoDesc:'含石榴籽、烟酰胺、火龙果与枇杷叶的抗氧化亮肤精华。针对暗沉与色沉。30 ml，专业护理与零售皆可。',
       benefits:[['shield','抗氧化'],['sun','均匀肤色'],['sparkle','清透']],
       series:'Lumina', line:'Lumina Skin Booster', name:'Radiance Brightening', title:'Lumina Skin Booster — Radiance Brightening',
@@ -125,7 +125,7 @@
       spec1:'暗沉 · 色沉', spec2:'石榴 + 烟酰胺'
     },
     hydromask:{
-      seoTitle:'Bifida Peptide Hydro Mask：修护面膜 | Boccini',
+      seoTitle:'激光后修护面膜：Bifida Peptide Hydro Mask | Boccini',
       seoDesc:'椰果纤维修护面膜，含 β-葡聚糖、5 种藻类提取物与乳酸菌发酵物。用于 MTS、水光、激光或焕肤后的补水与舒缓。',
       benefits:[['drop','密集保湿'],['leaf','舒缓'],['pulse','恢复']],
       series:'Mask', line:'Treatment Mask', name:'Bifida Peptide Hydro Mask', title:'Bifida Peptide Hydro Mask',
@@ -138,7 +138,7 @@
       spec1:'项目后 · 干燥', spec2:'β-葡聚糖 + 藻类'
     },
     cleanser:{
-      seoTitle:'Active Soothing Cleanser：专业泡沫洁面 | Boccini',
+      seoTitle:'专业洁面泡沫 1000 ml：Active Soothing Cleanser | Boccini',
       seoDesc:'含茵陈蒿、金缕梅、苦参与茶树的温和泡沫洁面。清洁而不破坏屏障，调节油脂并舒缓。1000 ml，适合各种肤质。',
       benefits:[['layers','深层清洁'],['oil','控油'],['leaf','舒缓']],
       series:'Treatment Essentials', line:'Treatment Essentials', name:'Active Soothing Cleanser', title:'Active Soothing Cleanser',
@@ -151,7 +151,7 @@
       spec1:'各种肤质', spec2:'茵陈蒿 + 茶树'
     },
     marine:{
-      seoTitle:'Marine Soft Skin：矿物海洋爽肤水，1000 ml | Boccini',
+      seoTitle:'敏感肌海洋爽肤水 1000 ml：Marine Soft Skin | Boccini',
       seoDesc:'含海水、神经酰胺 NP、泛醇与藻类的矿物海洋爽肤水。平衡 pH 并补水；也可作为敏感或日晒后肌肤的湿敷。',
       benefits:[['layers','pH 平衡'],['drop','保湿'],['waves','矿物质']],
       series:'Treatment Essentials', line:'Treatment Essentials', name:'Marine Soft Skin', title:'Marine Soft Skin',
@@ -164,7 +164,7 @@
       spec1:'各种肤质', spec2:'海水 + 神经酰胺 NP'
     },
     azulene:{
-      seoTitle:'Dewy Glow Azulene Gel：清凉舒缓凝胶 | Boccini',
+      seoTitle:'薁舒缓凝胶（含依克多因）1000 ml：Dewy Glow | Boccini',
       seoDesc:'含愈创薁、依克多因、6 种积雪草提取物与洋甘菊的清凉凝胶。舒缓敏感与热应激肌；激光或日晒后可作清凉面膜。1000 ml。',
       benefits:[['drop','快速降温'],['leaf','舒缓'],['shield','屏障支持']],
       series:'Treatment Essentials', line:'Treatment Essentials', name:'Dewy Glow Azulene Gel', title:'Dewy Glow Azulene Gel',
@@ -177,7 +177,7 @@
       spec1:'敏感 · 热应激', spec2:'愈创薁 + 依克多因'
     },
     neugel:{
-      seoTitle:'Dewy Neu Gel：焕肤后 pH 平衡中和凝胶 | Boccini',
+      seoTitle:'化学焕肤中和凝胶：Dewy Neu Gel | Boccini',
       seoDesc:'Dewy Peel Series D1 的 pH 平衡中和凝胶。焕肤后舒缓安定：5 ml，按摩 3 分钟后擦去。180 ml，专业护理使用。',
       tag:'无恢复期焕肤',
       benefits:[['layers','pH 平衡'],['leaf','舒缓'],['drop','轻盈保湿']],
